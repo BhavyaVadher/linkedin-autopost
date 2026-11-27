@@ -1,0 +1,20 @@
+name: Draft → approval issue
+on:
+  push:
+    paths: ["drafts/**/post.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: drafts
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Emoji + fallback fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji fonts-inter >/dev/null || true
+      - name: Render image and open issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/drafts.py open-issues
