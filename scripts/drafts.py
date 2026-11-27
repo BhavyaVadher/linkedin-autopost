@@ -151,12 +151,9 @@ def handle_comment():
         raise SystemExit(1)
     first = (meta.get("first_comment") or "").strip()
     note = ""
-    if first and post_urn:
-        try:
-            linkedin.add_comment(token, post_urn, first)
-            note = "\nFirst comment added."
-        except linkedin.LinkedInError as e:
-            note = f"\n(Couldn't add the first comment: {e.status})"
+    if first:
+        # LinkedIn's free "Share on LinkedIn" product can't create comments (403), so hand it over to paste.
+        note = f"\n\nSuggested first comment (paste it under the post within the first hour):\n\n> {first}"
     comment(num, f"Posted to LinkedIn: {url}{note}")
     sh("gh", "issue", "close", str(num), "--reason", "completed")
     log_line(draft, "posted", url)
