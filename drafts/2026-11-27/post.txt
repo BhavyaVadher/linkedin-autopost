@@ -1,0 +1,23 @@
+Friday poll: which data nightmare would you pick?
+
+I've worked with all of them, so let me set the scene.
+
+A) A 600-line SQL query with zero comments
+B) An Excel file with merged cells and 40 tabs
+C) A dashboard nobody trusts, built on a number nobody can explain
+
+Here's what I've learned from each:
+
+→ A taught me to write the comment I wish I'd found
+→ B taught me that "just export it" is never just
+→ C taught me that trust is a feature, and you build it with tests
+
+If I had to choose, I'd take A. At least SQL runs the same way twice.
+
+Whichever you pick, the fix usually starts the same way: make the messy thing visible, then prove your cleanup gives the same answer as the old way.
+
+Now it's your turn. A, B or C? And what's the worst data file you've ever inherited?
+
+Happy Friday 🙂
+
+#DataAnalytics #SQL #PowerBI #Automation #DataLife
