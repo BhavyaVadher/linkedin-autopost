@@ -1,0 +1,12 @@
+TEST DRAFT — do not approve. This only checks that drafts reach your phone.
+
+Every AI demo looks magical.
+Then it meets real company data.
+
+→ 47 Excel tabs
+→ 3 columns called "Final_v2"
+→ A CSV someone emailed in 2019 that became the source of truth
+
+What's the messiest dataset you've ever had to clean?
+
+#DataEngineering #AI #Analytics
