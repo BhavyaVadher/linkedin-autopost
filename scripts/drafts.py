@@ -4,6 +4,10 @@ Usage (from workflows):
   python scripts/drafts.py open-issues     # after a push: render + open an issue per new draft
   python scripts/drafts.py handle-comment  # on issue_comment: approve / skip
   python scripts/drafts.py check-token     # weekly: warn if the LinkedIn token stopped working
+  python scripts/drafts.py tg-poll         # every 5 min: Approve / Skip buttons tapped in Telegram
+
+Telegram (optional): secret TELEGRAM_JSON = {"bot_token": "...", "chat_id": "..."}. Each new draft is also sent
+to Telegram with Approve / Skip buttons; only taps from that chat count.
 """
 import datetime as dt
 import json
@@ -12,6 +16,9 @@ import pathlib
 import re
 import subprocess
 import sys
+import urllib.parse
+import urllib.request
+import uuid
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import linkedin  # noqa: E402
@@ -29,6 +36,57 @@ def sh(*args, check=True, capture=False):
 
 def gh_json(*args):
     return json.loads(sh("gh", *args, capture=True) or "null")
+
+
+def tg_conf():
+    raw = os.environ.get("TELEGRAM_JSON", "").strip()
+    return json.loads(raw) if raw else None
+
+
+def tg(method, params=None, files=None):
+    c = tg_conf()
+    if not c:
+        return None
+    url = f"https://api.telegram.org/bot{c['bot_token']}/{method}"
+    params = dict(params or {})
+    if files:  # multipart upload (stdlib only)
+        b = uuid.uuid4().hex
+        parts = []
+        for k, v in params.items():
+            parts.append(f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode())
+        for k, (name, data) in files.items():
+            parts.append(f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"; filename=\"{name}\"\r\n"
+                         f"Content-Type: application/octet-stream\r\n\r\n".encode() + data + b"\r\n")
+        body = b"".join(parts) + f"--{b}--\r\n".encode()
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+    else:
+        req = urllib.request.Request(url, data=urllib.parse.urlencode(params).encode())
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode())
+    except Exception as e:  # never break the GitHub flow because of Telegram
+        print("telegram error:", e)
+        return None
+
+
+def tg_send_draft(num, text, png, issue_url):
+    c = tg_conf()
+    if not c:
+        return
+    kb = json.dumps({"inline_keyboard": [[{"text": "✅ Approve & post", "callback_data": f"li:approve:{num}"},
+                                          {"text": "❌ Skip", "callback_data": f"li:skip:{num}"}]]})
+    msg = f"[LinkedIn draft #{num}]\n\n{text}\n\n(To change the wording, edit it in the issue first: {issue_url})"
+    if png and png.exists():
+        tg("sendPhoto", {"chat_id": c["chat_id"], "caption": f"[LinkedIn draft #{num}] image"},
+           files={"photo": ("card.png", png.read_bytes())})
+    tg("sendMessage", {"chat_id": c["chat_id"], "text": msg[:4000], "reply_markup": kb,
+                       "disable_web_page_preview": "true"})
+
+
+def tg_note(text):
+    c = tg_conf()
+    if c:
+        tg("sendMessage", {"chat_id": c["chat_id"], "text": text})
 
 
 def ensure_label(name, color, desc):
@@ -82,6 +140,7 @@ def open_issues():
         url = sh("gh", "issue", "create", "--title", title, "--body", body, "--label", "draft",
                  "--assignee", REPO.split("/")[0], capture=True).strip()
         (d / "issue.txt").write_text(url + "\n")
+        tg_send_draft(url.rstrip("/").split("/")[-1], text, png, url)
         changed = True
         print("Opened", url)
     if changed:
@@ -118,24 +177,28 @@ def log_line(draft, status, url=""):
 
 def handle_comment():
     event = json.loads(pathlib.Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
-    issue = event["issue"]
-    words = event["comment"]["body"].strip().lower()
+    act(event["issue"], event["comment"]["body"])
+
+
+def act(issue, words):
+    """Approve or skip one draft issue. Returns a short result line (also used for Telegram)."""
+    words = words.strip().lower()
     num = issue["number"]
     m = re.search(r"<!-- DRAFT:(\S+) REF:(\S+) -->", issue["body"] or "")
     if not m:
-        return
+        return "not a draft issue"
     draft, ref = m.group(1), m.group(2)
     if words.startswith("skip"):
         comment(num, "Skipped — nothing was posted.")
         sh("gh", "issue", "close", str(num), "--reason", "not planned")
         log_line(draft, "skipped")
-        return
+        return "Skipped — nothing was posted."
     if not words.startswith(("approve", "post", "yes")):
-        return
+        return "ignored"
     token = os.environ.get("LINKEDIN_TOKEN", "").strip()
     if not token:
         comment(num, "Can't post: the `LINKEDIN_TOKEN` secret isn't set. Add it under Settings → Secrets and variables → Actions, then reply **approve** again.")
-        return
+        return "Can't post: the LINKEDIN_TOKEN secret isn't set."
     sh("git", "fetch", "origin", ref, "--quiet", check=False)
     sh("git", "checkout", f"origin/{ref}", "--", f"drafts/{draft}", check=False)
     text = extract_post(issue["body"])
@@ -148,6 +211,7 @@ def handle_comment():
         if e.status in (401, 403):
             hint = "\n\nYour LinkedIn token has probably expired (they last 60 days). Make a new one (see README → Refresh the token), update the `LINKEDIN_TOKEN` secret, then reply **approve** again."
         comment(num, f"Posting failed — nothing was published.\n\n```\n{e}\n```{hint}")
+        tg_note(f"[LinkedIn #{num}] Posting FAILED — nothing was published.\n{str(e)[:300]}{hint}")
         raise SystemExit(1)
     first = (meta.get("first_comment") or "").strip()
     note = ""
@@ -157,6 +221,42 @@ def handle_comment():
     comment(num, f"Posted to LinkedIn: {url}{note}")
     sh("gh", "issue", "close", str(num), "--reason", "completed")
     log_line(draft, "posted", url)
+    return f"Posted to LinkedIn: {url}" + (f"\n\nSuggested first comment (paste it within the first hour):\n{first}" if first else "")
+
+
+def tg_poll():
+    """Handle Approve / Skip button taps (and 'approve N' / 'skip N' text) from the owner's Telegram chat."""
+    c = tg_conf()
+    if not c:
+        print("no TELEGRAM_JSON"); return
+    res = tg("getUpdates", {"timeout": 0, "allowed_updates": json.dumps(["callback_query"])}) or {}
+    ups = res.get("result", [])
+    if not ups:
+        print("no taps"); return
+    for u in ups:
+        q = u.get("callback_query")
+        if not q:
+            continue
+        data = q.get("data", "")
+        chat = str(((q.get("message") or {}).get("chat") or {}).get("id", ""))
+        if not data.startswith("li:") or chat != str(c["chat_id"]):
+            tg("answerCallbackQuery", {"callback_query_id": q["id"]}); continue
+        _, word, num = data.split(":")
+        tg("answerCallbackQuery", {"callback_query_id": q["id"], "text": "Working on it..."})
+        msg = q.get("message") or {}
+        tg("editMessageReplyMarkup", {"chat_id": chat, "message_id": msg.get("message_id"), "reply_markup": json.dumps({"inline_keyboard": []})})
+        try:
+            issue = gh_json("issue", "view", num, "--json", "number,body,state,labels")
+        except Exception:
+            issue = None
+        if not issue or issue["state"] != "OPEN" or "draft" not in [l["name"] for l in issue["labels"]]:
+            tg_note(f"[LinkedIn #{num}] already handled — nothing done."); continue
+        try:
+            result = act(issue, word)
+        except SystemExit:
+            continue
+        tg_note(f"[LinkedIn #{num}] {result}")
+    tg("getUpdates", {"offset": ups[-1]["update_id"] + 1, "timeout": 0})  # mark these taps as handled
 
 
 def check_token():
@@ -181,4 +281,4 @@ def check_token():
 
 
 if __name__ == "__main__":
-    {"open-issues": open_issues, "handle-comment": handle_comment, "check-token": check_token}[sys.argv[1]]()
+    {"open-issues": open_issues, "handle-comment": handle_comment, "check-token": check_token, "tg-poll": tg_poll}[sys.argv[1]]()

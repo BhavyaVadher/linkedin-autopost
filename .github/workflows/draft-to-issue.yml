@@ -17,4 +17,5 @@ jobs:
       - name: Render image and open issue
         env:
           GH_TOKEN: ${{ github.token }}
+          TELEGRAM_JSON: ${{ secrets.TELEGRAM_JSON }}
         run: python3 scripts/drafts.py open-issues
