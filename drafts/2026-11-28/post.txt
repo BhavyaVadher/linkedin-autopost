@@ -1,0 +1,22 @@
+Your weekend project: query a CSV without opening Excel
+
+Here's a 1-hour mini-project I'd give any data person.
+
+Try DuckDB. It lets you run SQL straight on CSV and Parquet files. No database server, no import wizard.
+
+The plan:
+→ Grab any messy CSV (your bank statement export works great)
+→ Write one SELECT that counts rows and finds the duplicates
+→ Write a second query that groups spending by month
+→ Save both queries in a file. That's your first repeatable check
+
+Why I like this:
+SQL on a raw file makes you look at the data before you trust it. And a saved query gives the same answer every time you run it, which is the habit that matters most in my day job in banking tech.
+
+Bonus round: do the same job in Python or Power Query, then compare the two answers. If they match, you've just done parity testing. If they don't, congrats, you found a bug before anyone else did.
+
+The docs are free, and the CSV and Parquet guides are a good place to start.
+
+What's on your weekend learning list? Drop it below.
+
+#SQL #DataAnalytics #DuckDB #Python #LearningInPublic

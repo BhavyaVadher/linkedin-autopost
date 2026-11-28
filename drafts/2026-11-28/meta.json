@@ -1,0 +1,9 @@
+{
+  "topic": "Saturday weekend learning: DuckDB mini-project, run SQL on a CSV and compare results for parity",
+  "why": "A concrete, free, one-hour project with clear steps is highly saveable, and the closing question invites people to share their own learning lists.",
+  "hook": "Your weekend project: query a CSV without opening Excel",
+  "alt_hook": "One free tool, one messy CSV, one hour. Ready?",
+  "first_comment": "DuckDB docs (CSV and Parquet guides): https://duckdb.org/docs/current/guides/overview",
+  "alt_text": "Card titled 'SQL on a CSV: no Excel needed' with three weekend mini-project steps and emojis.",
+  "sources": ["https://duckdb.org/docs/current/guides/overview", "https://duckdb.org/docs/current/guides/file_formats/overview"]
+}
