@@ -1,0 +1,79 @@
+<!doctype html>
+<!--
+  LinkedIn post image template (1080 x 1350, 4:5 portrait — the size that takes the most feed space).
+  Copy this file, fill the CONTENT block, then render with headless Chrome:
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --hide-scrollbars \
+      --force-device-scale-factor=1 --window-size=1080,1350 --screenshot=OUT.png "file://IN.html"
+  Layouts: set <body class="..."> to one of:
+    "vs"     — two-panel meme: Expectation vs Reality / Me vs The data (fill .panel-a and .panel-b)
+    "big"    — one giant punchline with a big emoji (fill .big-emoji, .big-text, .big-sub)
+    "list"   — numbered tips with emojis (fill .list items)
+  Theme: add "light" to the body class for a cream background on alternate days.
+-->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1350px;overflow:hidden}
+  body{font-family:"Inter Tight",-apple-system,"Helvetica Neue",Arial,"Noto Color Emoji",sans-serif;
+       background:radial-gradient(120% 80% at 10% 0%,#123047 0%,#0a0f1a 55%) ,#0a0f1a;color:#f4f6fb;position:relative}
+  body.light{background:radial-gradient(120% 80% at 10% 0%,#fff6dc 0%,#fdf2e9 55%),#fdf2e9;color:#141824}
+  .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
+  .b1{width:620px;height:620px;left:-180px;top:-160px;background:#22d3ee}
+  .b2{width:640px;height:640px;right:-220px;bottom:-200px;background:#a78bfa}
+  .b3{width:380px;height:380px;right:120px;top:220px;background:#f472b6;opacity:.25}
+  body.light .blob{opacity:.35}
+  .wrap{position:absolute;inset:70px 70px 150px 70px;display:flex;flex-direction:column}
+  .kicker{display:inline-block;align-self:flex-start;font:700 26px/1 "JetBrains Mono",Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;
+          padding:14px 20px;border-radius:14px;background:#facc15;color:#111;transform:rotate(-2deg);box-shadow:6px 6px 0 #111}
+  .title{margin-top:44px;font-weight:900;font-size:84px;line-height:1.0;letter-spacing:-.035em}
+  .title em{font-style:normal;background:linear-gradient(95deg,#22d3ee,#a78bfa 55%,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+  body.light .title em{background:linear-gradient(95deg,#0891b2,#7c3aed 55%,#db2777);-webkit-background-clip:text;background-clip:text}
+  /* vs layout */
+  .vs-grid{margin-top:50px;flex:1;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .panel{border-radius:34px;padding:40px 34px;display:flex;flex-direction:column;justify-content:space-between;
+         background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.14);box-shadow:10px 10px 0 rgba(0,0,0,.35)}
+  body.light .panel{background:#fff;border-color:#111;box-shadow:10px 10px 0 #111}
+  .panel .label{font:800 30px/1 "JetBrains Mono",Menlo,monospace;text-transform:uppercase;letter-spacing:.08em;opacity:.75}
+  .panel .emoji{font-size:200px;line-height:1;text-align:center;margin:30px 0}
+  .panel .cap{font-size:40px;font-weight:700;line-height:1.15}
+  .panel-b{transform:rotate(1.5deg)}
+  .vs-badge{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%) rotate(-8deg);font:900 54px/1 -apple-system,sans-serif;
+            background:#f472b6;color:#111;padding:18px 26px;border-radius:999px;box-shadow:6px 6px 0 #111;z-index:3}
+  /* big layout */
+  .big{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+  .big-emoji{font-size:300px;line-height:1;transform:rotate(-6deg);filter:drop-shadow(12px 12px 0 rgba(0,0,0,.35))}
+  .big-text{margin-top:50px;font-weight:900;font-size:78px;line-height:1.03;letter-spacing:-.03em}
+  .big-sub{margin-top:26px;font-size:38px;opacity:.8;line-height:1.25}
+  /* list layout */
+  .list{margin-top:50px;display:flex;flex-direction:column;gap:26px}
+  .item{display:flex;gap:26px;align-items:center;border-radius:28px;padding:28px 30px;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.14)}
+  body.light .item{background:#fff;border-color:#111;box-shadow:8px 8px 0 #111}
+  .item .n{font-size:70px;line-height:1}
+  .item .t{font-size:40px;font-weight:700;line-height:1.15}
+  .layout{display:none}
+  body.vs .layout.vs, body.big .layout.big, body.list .layout.list{display:flex}
+  body.vs .layout.vs{display:grid}
+  .foot{position:absolute;left:70px;right:70px;bottom:56px;display:flex;align-items:center;justify-content:space-between;font-size:28px;opacity:.85}
+  .who{display:flex;align-items:center;gap:16px;font-weight:700}
+  .av{width:62px;height:62px;border-radius:50%;object-fit:cover;border:3px solid currentColor}
+  .url{font-family:"JetBrains Mono",Menlo,monospace;font-size:24px;opacity:.8}
+</style></head>
+<!-- ===== CONTENT: change the body class and the text below ===== -->
+<body class="vs light">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap">
+    <div class="kicker">Sunday thought</div>
+    <div class="title">Sunday me vs <em>Monday dashboard</em></div>
+    <div class="layout vs vs-grid">
+      <div class="panel panel-a"><div class="label">Sunday</div><div class="emoji">😌☕️</div><div class="cap">"It's basically done. Just a tiny tweak."</div></div>
+      <div class="panel panel-b"><div class="label">Monday</div><div class="emoji">🔥📉</div><div class="cap">Column "Final_v3_REAL" has entered the chat.</div></div>
+    </div>
+  </div>
+  <div class="vs-badge" id="vs">VS</div>
+  <div class="foot">
+    <div class="who"><img class="av" src="../../assets/avatar.jpg" alt="">Bhavya Vadher</div>
+    <div class="url">bhavyavadher.github.io</div>
+  </div>
+  <script>if(!document.body.classList.contains('vs'))document.getElementById('vs').style.display='none'</script>
+</body></html>

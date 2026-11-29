@@ -1,0 +1,23 @@
+Sunday scaries, data edition.
+
+You know the feeling.
+
+Monday's dashboard is "almost done."
+Which means:
+→ the numbers match, mostly
+→ one filter does something spooky
+→ a column is named "Final_v3_REAL"
+
+I've learned one thing in data work:
+the bug you ignore on Sunday is always the first message on Monday.
+
+So my plan for the week ahead is simple:
+→ write one test before the fix
+→ rename one terrible column
+→ say "I'm not sure yet" out loud, once
+
+Small wins. Fewer surprises.
+
+What's the one thing you want to fix before Monday hits?
+
+#DataAnalytics #Automation #TechCareers #PowerBI
