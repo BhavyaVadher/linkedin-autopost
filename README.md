@@ -7,7 +7,7 @@ GitHub Actions render the image and open an **issue** — you get it as a notifi
 - Comment **skip** → closed, nothing posted.
 - Want different wording? Edit the text between the lines in the issue first, then comment **approve**.
 
-Each draft is also sent to **Telegram** with ✅ Approve / ❌ Skip buttons (secret `TELEGRAM_JSON`; taps are picked up every ~5 min by `telegram-poll.yml`; only taps from that chat count).
+Each draft is also sent to **Telegram** with ✅ Approve / ❌ Skip buttons (secret `TELEGRAM_JSON`; taps are handled within seconds by `telegram-listen.yml`, which long-polls while a draft is open; only taps from that chat count).
 
 Only the repo owner's comments can publish. Everything here runs on free tiers.
 

@@ -141,6 +141,7 @@ def open_issues():
                  "--assignee", REPO.split("/")[0], capture=True).strip()
         (d / "issue.txt").write_text(url + "\n")
         tg_send_draft(url.rstrip("/").split("/")[-1], text, png, url)
+        sh("gh", "workflow", "run", "telegram-listen.yml", check=False)   # start listening for the Approve / Skip tap
         changed = True
         print("Opened", url)
     if changed:
@@ -224,61 +225,79 @@ def act(issue, words):
     return f"Posted to LinkedIn: {url}" + (f"\n\nSuggested first comment (paste it within the first hour):\n{first}" if first else "")
 
 
+def handle_update(u, c):
+    q = u.get("callback_query")
+    if not q:
+        return
+    data = q.get("data", "")
+    chat = str(((q.get("message") or {}).get("chat") or {}).get("id", ""))
+    if not data.startswith("li:") or chat != str(c["chat_id"]):
+        tg("answerCallbackQuery", {"callback_query_id": q["id"]}); return
+    _, word, num = data.split(":")
+    if word == "test":
+        tg("answerCallbackQuery", {"callback_query_id": q["id"], "text": "Test received"}); return
+    tg("answerCallbackQuery", {"callback_query_id": q["id"], "text": "Working on it..."})
+    msg = q.get("message") or {}
+    tg("editMessageReplyMarkup", {"chat_id": chat, "message_id": msg.get("message_id"), "reply_markup": json.dumps({"inline_keyboard": []})})
+    try:
+        issue = gh_json("issue", "view", num, "--json", "number,body,state,labels")
+    except Exception:
+        issue = None
+    if not issue or issue["state"] != "OPEN" or "draft" not in [l["name"] for l in issue["labels"]]:
+        tg_note(f"[LinkedIn #{num}] already handled - nothing done."); return
+    try:
+        result = act(issue, word)
+    except SystemExit:
+        return
+    tg_note(f"[LinkedIn #{num}] {result}")
+
+
+def open_drafts():
+    try:
+        return gh_json("issue", "list", "--label", "draft", "--state", "open", "--json", "number") or []
+    except Exception:
+        return [1]   # unknown: keep listening
+
+
 def tg_poll():
-    """Handle Approve / Skip button taps (and 'approve N' / 'skip N' text) from the owner's Telegram chat."""
+    """One quick pass (manual use)."""
     c = tg_conf()
     if not c:
         print("no TELEGRAM_JSON"); return
     res = tg("getUpdates", {"timeout": 0, "allowed_updates": json.dumps(["callback_query"])}) or {}
     ups = res.get("result", [])
-    if not ups:
-        print("no taps"); return
     for u in ups:
-        q = u.get("callback_query")
-        if not q:
-            continue
-        data = q.get("data", "")
-        chat = str(((q.get("message") or {}).get("chat") or {}).get("id", ""))
-        if not data.startswith("li:") or chat != str(c["chat_id"]):
-            tg("answerCallbackQuery", {"callback_query_id": q["id"]}); continue
-        _, word, num = data.split(":")
-        tg("answerCallbackQuery", {"callback_query_id": q["id"], "text": "Working on it..."})
-        msg = q.get("message") or {}
-        tg("editMessageReplyMarkup", {"chat_id": chat, "message_id": msg.get("message_id"), "reply_markup": json.dumps({"inline_keyboard": []})})
-        try:
-            issue = gh_json("issue", "view", num, "--json", "number,body,state,labels")
-        except Exception:
-            issue = None
-        if not issue or issue["state"] != "OPEN" or "draft" not in [l["name"] for l in issue["labels"]]:
-            tg_note(f"[LinkedIn #{num}] already handled — nothing done."); continue
-        try:
-            result = act(issue, word)
-        except SystemExit:
-            continue
-        tg_note(f"[LinkedIn #{num}] {result}")
-    tg("getUpdates", {"offset": ups[-1]["update_id"] + 1, "timeout": 0})  # mark these taps as handled
+        handle_update(u, c)
+    if ups:
+        tg("getUpdates", {"offset": ups[-1]["update_id"] + 1, "timeout": 0})
+    print(len(ups), "taps")
 
 
-def check_token():
-    token = os.environ.get("LINKEDIN_TOKEN", "").strip()
-    ok = False
-    if token:
-        try:
-            linkedin.whoami(token)
-            ok = True
-        except linkedin.LinkedInError:
-            ok = False
-    if ok:
-        print("LinkedIn token OK")
-        return
-    ensure_label("token", "f472b6", "LinkedIn token needs refreshing")
-    existing = gh_json("issue", "list", "--label", "token", "--state", "open", "--json", "number")
-    if not existing:
-        sh("gh", "issue", "create", "--label", "token", "--assignee", REPO.split("/")[0],
-           "--title", "LinkedIn token expired — refresh it to keep auto-posting",
-           "--body", "The `LINKEDIN_TOKEN` secret no longer works (tokens last 60 days). "
-                     "Follow README → Refresh the token, update the secret, then close this issue.")
+def tg_listen():
+    """Long-poll Telegram for Approve / Skip taps for up to ~5h40m while a draft is open, then hand over to a fresh run.
+    Answers a tap within seconds. Public repo, so Actions minutes are free."""
+    import time
+    c = tg_conf()
+    if not c:
+        print("no TELEGRAM_JSON"); return
+    end, offset, checked = time.time() + 5 * 3600 + 40 * 60, None, 0
+    while time.time() < end:
+        if time.time() - checked > 600:
+            checked = time.time()
+            if not open_drafts():
+                print("no open drafts - stopping"); return
+        params = {"timeout": 50, "allowed_updates": json.dumps(["callback_query"])}
+        if offset: params["offset"] = offset
+        res = tg("getUpdates", params) or {}
+        for u in res.get("result", []):
+            offset = u["update_id"] + 1
+            handle_update(u, c)
+        if offset:
+            tg("getUpdates", {"offset": offset, "timeout": 0})
+    if open_drafts():
+        sh("gh", "workflow", "run", "telegram-listen.yml", check=False)
+        print("handed over to a new listener run")
 
 
 if __name__ == "__main__":
-    {"open-issues": open_issues, "handle-comment": handle_comment, "check-token": check_token, "tg-poll": tg_poll}[sys.argv[1]]()
+    {"open-issues": open_issues, "handle-comment": handle_comment, "check-token": check_token, "tg-poll": tg_poll, "tg-listen": tg_listen}[sys.argv[1]]()

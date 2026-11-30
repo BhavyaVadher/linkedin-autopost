@@ -1,0 +1,26 @@
+name: Telegram Approve / Skip listener
+# Started by "Draft -> approval issue" (and by itself every ~5h40m while a draft is open). Long-polls Telegram,
+# so a button tap is handled within seconds. Stops when no draft issue is open.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: tg-listen
+  cancel-in-progress: true
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Listen for button taps
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          TELEGRAM_JSON: ${{ secrets.TELEGRAM_JSON }}
+        run: python3 scripts/drafts.py tg-listen
