@@ -299,5 +299,26 @@ def tg_listen():
         print("handed over to a new listener run")
 
 
+def check_token():
+    token = os.environ.get("LINKEDIN_TOKEN", "").strip()
+    ok = False
+    if token:
+        try:
+            linkedin.whoami(token)
+            ok = True
+        except linkedin.LinkedInError:
+            ok = False
+    if ok:
+        print("LinkedIn token OK")
+        return
+    ensure_label("token", "f472b6", "LinkedIn token needs refreshing")
+    existing = gh_json("issue", "list", "--label", "token", "--state", "open", "--json", "number")
+    if not existing:
+        sh("gh", "issue", "create", "--label", "token", "--assignee", REPO.split("/")[0],
+           "--title", "LinkedIn token expired — refresh it to keep auto-posting",
+           "--body", "The `LINKEDIN_TOKEN` secret no longer works (tokens last 60 days). "
+                     "Follow README → Refresh the token, update the secret, then close this issue.")
+
+
 if __name__ == "__main__":
     {"open-issues": open_issues, "handle-comment": handle_comment, "check-token": check_token, "tg-poll": tg_poll, "tg-listen": tg_listen}[sys.argv[1]]()
