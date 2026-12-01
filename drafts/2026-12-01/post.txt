@@ -1,0 +1,25 @@
+Your AI assistant is only as good as its sources.
+
+Apple just announced deals with news publishers, including CNN, the BBC and the AP, so Siri's AI can use their content (per Deadline).
+
+My take as a data person:
+
+→ Everyone is racing for better models
+→ The real edge is clean, trusted, licensed data
+→ A smart model on messy inputs is just a confident wrong answer
+
+I see this in every data project. We spend 80% of the time on where the data comes from and whether we can trust it. The model is the fun 20%.
+
+Same lesson for automation. Before you build the shiny thing, ask:
+
+1. Where does this data come from?
+2. Who owns it?
+3. How will I know when it's wrong?
+
+If you can't answer those, the demo will look great and production will not.
+
+The boring work (sources, checks, tests) is what makes AI actually useful.
+
+What's one data source you trust completely, and one you never would?
+
+#AI #DataEngineering #Automation #DataQuality #TechNews
