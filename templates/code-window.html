@@ -1,0 +1,58 @@
+<!doctype html>
+<!--
+  Realistic code screenshot (looks like a real editor + terminal, not a designed card).
+  Use it for data/automation lessons: REAL code you actually ran, and its REAL output (copy the terminal text exactly).
+  Copy to drafts/DATE/card.html, fill FILE NAME, CODE lines and OUTPUT lines. Set meta "image_size": [1200, 1000]
+  (or taller if needed, max 1350). Keep it short: 8-18 code lines, 2-8 output lines. Escape < > & in code as &lt; &gt; &amp;.
+  Syntax colour: wrap pieces in <span class="k"> keyword, "s" string, "n" number, "c" comment, "f" function name.
+-->
+<html><head><meta charset="utf-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:100%;height:100%;background:#1e1e1e;overflow:hidden}
+  body{font:15px/1 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#ccc;display:flex;flex-direction:column}
+  .bar{height:34px;background:#323233;display:flex;align-items:center;padding:0 12px;gap:8px;flex:none}
+  .dot{width:12px;height:12px;border-radius:50%}
+  .bar .t{flex:1;text-align:center;font-size:13px;color:#9d9d9d;margin-right:60px}
+  .tabs{height:36px;background:#252526;display:flex;flex:none}
+  .tab{padding:0 16px;display:flex;align-items:center;gap:8px;font-size:13px;color:#fff;background:#1e1e1e;border-top:1px solid #0078d4}
+  .tab .ic{color:#3c9bd6;font-weight:700;font-size:12px}
+  .code{flex:1;padding:14px 0;font:17px/1.6 Menlo,"DejaVu Sans Mono",Consolas,monospace;color:#d4d4d4;overflow:hidden}
+  .ln{display:flex;white-space:pre}
+  .ln i{font-style:normal;width:56px;text-align:right;padding-right:22px;color:#6e7681;flex:none}
+  .k{color:#c586c0}.s{color:#ce9178}.n{color:#b5cea8}.c{color:#6a9955}.f{color:#dcdcaa}.v{color:#9cdcfe}
+  .term{flex:none;border-top:1px solid #3c3c3c;background:#181818}
+  .term .h{height:32px;display:flex;align-items:center;gap:22px;padding:0 18px;font-size:12px;letter-spacing:.04em;color:#9d9d9d}
+  .term .h b{color:#e7e7e7;font-weight:500;border-bottom:1px solid #e7e7e7;padding-bottom:6px;margin-top:6px}
+  .term pre{padding:8px 18px 18px;font:16px/1.55 Menlo,"DejaVu Sans Mono",Consolas,monospace;color:#cccccc;white-space:pre-wrap}
+  .p{color:#3fb950}
+  .status{height:24px;background:#007acc;color:#fff;font-size:12px;display:flex;align-items:center;gap:18px;padding:0 12px;flex:none}
+</style></head>
+<body>
+  <div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span>
+    <span class="t">dedupe.py — data-checks</span></div>
+  <div class="tabs"><div class="tab"><span class="ic">PY</span>dedupe.py</div></div>
+  <div class="code">
+<!-- CODE: one <div class="ln"><i>N</i>...</div> per line -->
+<div class="ln"><i>1</i><span class="k">import</span> duckdb</div>
+<div class="ln"><i>2</i></div>
+<div class="ln"><i>3</i><span class="c"># same customer, same day, same amount = probably a double load</span></div>
+<div class="ln"><i>4</i><span class="v">dupes</span> = duckdb.<span class="f">sql</span>(<span class="s">"""</span></div>
+<div class="ln"><i>5</i><span class="s">    SELECT customer_id, txn_date, amount, COUNT(*) AS n</span></div>
+<div class="ln"><i>6</i><span class="s">    FROM 'payments.csv'</span></div>
+<div class="ln"><i>7</i><span class="s">    GROUP BY ALL HAVING n &gt; 1</span></div>
+<div class="ln"><i>8</i><span class="s">"""</span>)</div>
+<div class="ln"><i>9</i><span class="f">print</span>(dupes)</div>
+  </div>
+  <div class="term">
+    <div class="h"><span>PROBLEMS</span><span>OUTPUT</span><b>TERMINAL</b><span>PORTS</span></div>
+<!-- OUTPUT: the real output, exactly as printed -->
+<pre><span class="p">$</span> python3 dedupe.py
+┌─────────────┬────────────┬────────┬───────┐
+│ customer_id │  txn_date  │ amount │   n   │
+├─────────────┼────────────┼────────┼───────┤
+│ C-1042      │ 2026-11-03 │  89.99 │     2 │
+└─────────────┴────────────┴────────┴───────┘</pre>
+  </div>
+  <div class="status"><span>⎇ main</span><span>Python 3.12</span><span style="margin-left:auto">Ln 9, Col 13</span><span>UTF-8</span></div>
+</body></html>

@@ -120,6 +120,34 @@ def post_with_image(token, text, image_bytes, alt_text=""):
     return post_urn, url
 
 
+def post_text(token, text):
+    """Text-only post (no image)."""
+    author, _ = whoami(token)
+    body = {
+        "author": author,
+        "commentary": to_little_text(text),
+        "visibility": "PUBLIC",
+        "distribution": {"feedDistribution": "MAIN_FEED", "targetEntities": [], "thirdPartyDistributionChannels": []},
+        "lifecycleState": "PUBLISHED",
+        "isReshareDisabledByAuthor": False,
+    }
+    last = None
+    for v in _versions():
+        try:
+            _, headers, _ = _rest("POST", "posts", token, body, v)
+            break
+        except LinkedInError as e:
+            last = e
+            if e.status == 426 or "VERSION" in e.body.upper():
+                continue
+            raise
+    else:
+        raise last
+    post_urn = headers.get("x-restli-id") or headers.get("X-RestLi-Id") or ""
+    url = f"https://www.linkedin.com/feed/update/{post_urn}/" if post_urn else "https://www.linkedin.com/in/me/recent-activity/all/"
+    return post_urn, url
+
+
 def add_comment(token, post_urn, text):
     author, _ = whoami(token)
     version = _versions()[0]

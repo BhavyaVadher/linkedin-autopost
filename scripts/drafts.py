@@ -93,14 +93,53 @@ def ensure_label(name, color, desc):
     sh("gh", "label", "create", name, "--color", color, "--description", desc, "--force", check=False)
 
 
-def render(card_html: pathlib.Path) -> pathlib.Path:
+def _chrome():
+    return next(p for p in ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser")
+                if subprocess.run(["which", p], capture_output=True).returncode == 0)
+
+
+def render(card_html: pathlib.Path, size=(1080, 1350)) -> pathlib.Path:
     png = card_html.with_suffix(".png")
-    chrome = next(p for p in ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser")
-                  if subprocess.run(["which", p], capture_output=True).returncode == 0)
-    sh(chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
-       "--force-device-scale-factor=1", "--window-size=1080,1350", "--allow-file-access-from-files",
+    sh(_chrome(), "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+       "--force-device-scale-factor=1", f"--window-size={size[0]},{size[1]}", "--allow-file-access-from-files",
        "--virtual-time-budget=8000", f"--screenshot={png}", f"file://{card_html}")
     return png
+
+
+def screenshot_url(url: str, png: pathlib.Path, size=(1200, 1350)) -> pathlib.Path:
+    """Real screenshot of a public page (e.g. the official announcement), at 2x for a crisp image."""
+    sh(_chrome(), "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+       "--force-device-scale-factor=2", f"--window-size={size[0]},{size[1]}", "--virtual-time-budget=15000",
+       "--user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+       f"--screenshot={png}", url, check=False)
+    return png
+
+
+def crop(png: pathlib.Path, box):
+    """Keep only box = [x, y, w, h] (CSS px; the screenshot is 2x) - e.g. the headline area, leaving cookie pop-ups out."""
+    try:
+        from PIL import Image
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pillow"], check=False)
+        from PIL import Image
+    x, y, w, h = (int(v) * 2 for v in box)
+    im = Image.open(png); im.crop((x, y, min(x + w, im.width), min(y + h, im.height))).save(png)
+    return png
+
+
+def make_image(d: pathlib.Path, meta: dict):
+    """Image for a draft, first match wins:
+    card.html (rendered; meta "image_size": [w, h], default 1080x1350) -> meta "screenshot_url" (real page screenshot)
+    -> a card.png the routine made itself (real chart / licensed photo). No image -> text-only post."""
+    size = tuple(meta.get("image_size") or (1080, 1350))
+    if (d / "card.html").exists():
+        return render(d / "card.html", size)
+    if meta.get("screenshot_url"):
+        png = screenshot_url(meta["screenshot_url"], d / "card.png", tuple(meta.get("image_size") or (1200, 1350)))
+        if not png.exists():
+            return None
+        return crop(png, meta.get("screenshot_crop") or [0, 0, 1200, 1000])
+    return d / "card.png" if (d / "card.png").exists() else None
 
 
 def read_meta(d: pathlib.Path) -> dict:
@@ -115,9 +154,8 @@ def open_issues():
         d = post.parent
         if (d / "issue.txt").exists():
             continue
-        card = d / "card.html"
-        png = render(card) if card.exists() else None
         meta = read_meta(d)
+        png = make_image(d, meta)
         text = post.read_text().strip()
         img_md = ""
         if png and png.exists():
@@ -206,7 +244,10 @@ def act(issue, words):
     png = ROOT / "drafts" / draft / "card.png"
     meta = read_meta(ROOT / "drafts" / draft)
     try:
-        post_urn, url = linkedin.post_with_image(token, text, png.read_bytes(), meta.get("alt_text", meta.get("hook", "")))
+        if png.exists():
+            post_urn, url = linkedin.post_with_image(token, text, png.read_bytes(), meta.get("alt_text", meta.get("hook", "")))
+        else:
+            post_urn, url = linkedin.post_text(token, text)
     except linkedin.LinkedInError as e:
         hint = ""
         if e.status in (401, 403):

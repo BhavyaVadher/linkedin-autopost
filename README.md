@@ -1,6 +1,6 @@
 # LinkedIn autopost (free, approval-first)
 
-Every morning a Claude cloud routine writes a LinkedIn post and a funny image card and commits them to `drafts/YYYY-MM-DD/`.
+Every morning a Claude cloud routine checks the last 48 hours of AI news (a big new launch takes the day), writes a LinkedIn post and a real-looking image, and commits them to `drafts/YYYY-MM-DD/`.
 GitHub Actions render the image and open an **issue** — you get it as a notification in the GitHub mobile app.
 
 - Comment **approve** → it posts to LinkedIn (text + image) and replies with the link.
@@ -16,9 +16,10 @@ Only the repo owner's comments can publish. Everything here runs on free tiers.
 | Path | What it is |
 |---|---|
 | `drafts/<date>/post.txt` | Post text (written by the routine) |
-| `drafts/<date>/card.html` → `card.png` | Image card (rendered by the Action) |
+| `drafts/<date>/card.png` | The image. Made one of three ways: `card.html` rendered by the Action (realistic code screenshot from `templates/code-window.html`), a real Chrome screenshot of `screenshot_url` from meta.json (top area, cookie pop-ups cropped out), or a real chart / licensed Wikimedia photo the routine saves itself. No image = text-only post. |
 | `drafts/<date>/meta.json` | Topic, alt hook, first comment, sources |
-| `templates/card-template.html` | Image template (layouts: `vs`, `big`, `list`; add `light` for the cream theme) |
+| `templates/code-window.html` | Realistic editor + terminal screenshot (real code, real output) |
+| `templates/card-template.html` | Old meme-card template (retired 2026-12-02: looked AI-made) |
 | `scripts/linkedin.py` | LinkedIn API client (stdlib only) |
 | `scripts/drafts.py` | Action logic: open issues, approve/skip, token check |
 | `posts-log.md` | History of posted/skipped drafts |
