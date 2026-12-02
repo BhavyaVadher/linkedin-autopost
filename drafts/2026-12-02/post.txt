@@ -1,0 +1,26 @@
+That weird quirk in the old script? It's a feature.
+
+Rewriting legacy automation looks simple: read the old code, write new code, done.
+
+It never is.
+
+Old scripts hide behaviors nobody wrote down:
+→ rounding that happens in one odd place
+→ a trailing space someone's report depends on
+→ a sort order that "just worked" for ten years
+→ blank cells quietly treated as zero
+
+If you "clean it up" in the rewrite, something downstream breaks. Quietly. On a Friday.
+
+What helps me:
+1. Run the old process on real inputs and save the outputs
+2. Run the new one on the same inputs
+3. Diff them. Every difference is either a bug or a decision you make on purpose
+
+Don't trust "it looks right." Trust a diff.
+
+The quirk you want to delete is often the thing someone's whole process depends on.
+
+What's the strangest legacy behavior you've ever had to keep?
+
+#DataAnalytics #Automation #Python #LegacyModernization #Testing
