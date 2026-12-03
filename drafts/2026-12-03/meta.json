@@ -1,0 +1,11 @@
+{
+  "topic": "Thursday career growth: count skills in job posts to decide what to learn next",
+  "image_type": "code",
+  "image_size": [1200, 800],
+  "why": "A concrete 10-minute method with a real code screenshot is saveable, and the closing question gets people naming their target skill.",
+  "hook": "Stop guessing which skill to learn next.",
+  "alt_hook": "Want to know what to learn next? Count it.",
+  "first_comment": "Tip: do this for 20 posts, not 6. My sample was made-up to show the idea, so run it on real postings for your role.",
+  "alt_text": "Code editor with a short Python script counting skills in job posts and a terminal showing SQL 6/6, Python 4/6, Power BI 3/6, testing 3/6, Excel 2/6.",
+  "sources": []
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:100%;height:100%;background:#1e1e1e;overflow:hidden}
+  body{font:15px/1 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#ccc;display:flex;flex-direction:column}
+  .bar{height:34px;background:#323233;display:flex;align-items:center;padding:0 12px;gap:8px;flex:none}
+  .dot{width:12px;height:12px;border-radius:50%}
+  .bar .t{flex:1;text-align:center;font-size:13px;color:#9d9d9d;margin-right:60px}
+  .tabs{height:36px;background:#252526;display:flex;flex:none}
+  .tab{padding:0 16px;display:flex;align-items:center;gap:8px;font-size:13px;color:#fff;background:#1e1e1e;border-top:1px solid #0078d4}
+  .tab .ic{color:#3c9bd6;font-weight:700;font-size:12px}
+  .code{flex:1;padding:14px 0;font:17px/1.6 Menlo,"DejaVu Sans Mono",Consolas,monospace;color:#d4d4d4;overflow:hidden}
+  .ln{display:flex;white-space:pre}
+  .ln i{font-style:normal;width:56px;text-align:right;padding-right:22px;color:#6e7681;flex:none}
+  .k{color:#c586c0}.s{color:#ce9178}.n{color:#b5cea8}.c{color:#6a9955}.f{color:#dcdcaa}.v{color:#9cdcfe}
+  .term{flex:none;border-top:1px solid #3c3c3c;background:#181818}
+  .term .h{height:32px;display:flex;align-items:center;gap:22px;padding:0 18px;font-size:12px;letter-spacing:.04em;color:#9d9d9d}
+  .term .h b{color:#e7e7e7;font-weight:500;border-bottom:1px solid #e7e7e7;padding-bottom:6px;margin-top:6px}
+  .term pre{padding:8px 18px 18px;font:16px/1.55 Menlo,"DejaVu Sans Mono",Consolas,monospace;color:#cccccc;white-space:pre-wrap}
+  .p{color:#3fb950}
+  .status{height:24px;background:#007acc;color:#fff;font-size:12px;display:flex;align-items:center;gap:18px;padding:0 12px;flex:none}
+</style></head>
+<body>
+  <div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span>
+    <span class="t">skills.py — job-search</span></div>
+  <div class="tabs"><div class="tab"><span class="ic">PY</span>skills.py</div></div>
+  <div class="code">
+<div class="ln"><i>1</i><span class="k">from</span> collections <span class="k">import</span> Counter</div>
+<div class="ln"><i>2</i></div>
+<div class="ln"><i>3</i><span class="v">counts</span> = <span class="f">Counter</span>()</div>
+<div class="ln"><i>4</i><span class="k">for</span> <span class="v">line</span> <span class="k">in</span> <span class="f">open</span>(<span class="s">"jobs.txt"</span>):</div>
+<div class="ln"><i>5</i>    <span class="v">skills</span> = line.<span class="f">split</span>(<span class="s">":"</span>)[<span class="n">1</span>].<span class="f">split</span>(<span class="s">","</span>)</div>
+<div class="ln"><i>6</i>    counts.<span class="f">update</span>(s.<span class="f">strip</span>() <span class="k">for</span> s <span class="k">in</span> skills)</div>
+<div class="ln"><i>7</i></div>
+<div class="ln"><i>8</i><span class="k">for</span> <span class="v">skill</span>, <span class="v">n</span> <span class="k">in</span> counts.<span class="f">most_common</span>(<span class="n">5</span>):</div>
+<div class="ln"><i>9</i>    <span class="f">print</span>(<span class="s">f"{skill:&lt;14}{'#' * n} {n}/6"</span>)</div>
+  </div>
+  <div class="term">
+    <div class="h"><span>PROBLEMS</span><span>OUTPUT</span><b>TERMINAL</b><span>PORTS</span></div>
+<pre><span class="p">$</span> python3 skills.py
+SQL           ###### 6/6
+Python        #### 4/6
+Power BI      ### 3/6
+testing       ### 3/6
+Excel         ## 2/6</pre>
+  </div>
+  <div class="status"><span>⎇ main</span><span>Python 3.11</span><span style="margin-left:auto">Ln 9, Col 47</span><span>UTF-8</span></div>
+</body></html>

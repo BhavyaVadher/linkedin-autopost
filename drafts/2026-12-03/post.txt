@@ -1,0 +1,23 @@
+Stop guessing which skill to learn next.
+
+Count it.
+
+Here is my 10-minute method:
+→ Copy 20 job posts for the role you want
+→ Paste the skills lines into a text file
+→ Count what shows up most
+
+I did a tiny version with 6 sample posts (made-up, just to show the idea). A few lines of Python and the answer was obvious: SQL in every single one.
+
+Why this works:
+→ You learn what the market actually asks for
+→ You stop chasing every shiny tool
+→ Your resume keywords match real demand
+
+Working in banking tech taught me one more thing: "testing" shows up more than people expect. Boring skills pay the bills.
+
+Pick the top 2. Ignore the rest for a month.
+
+What is the one skill you keep seeing in job posts for your next role?
+
+#CareerGrowth #DataAnalytics #Python #SQL #JobSearch
