@@ -1,0 +1,26 @@
+Friday poll: what would you automate first?
+
+My vote goes to the boring stuff.
+
+Not the clever project. The thing you do every week without thinking.
+
+Here are the usual suspects:
+
+→ A) The weekly report refresh
+→ B) Cleaning the same messy export
+→ C) Status update emails
+→ D) Renaming and filing files
+
+My rule: if you did it three times this month, a script can probably do it.
+
+One catch I learned the hard way.
+
+Automating a task is the easy part. Proving the output is still right is the real work. Run the old way and the new way side by side, and compare the results before you trust it.
+
+Small wins add up. An hour saved each week is a full work week back by the end of the year.
+
+So tell me: A, B, C or D?
+
+And what is the one task you wish would just do itself?
+
+#Automation #DataAnalytics #Python #PowerAutomate #CareerGrowth

@@ -1,0 +1,10 @@
+{
+  "topic": "Friday poll: which boring weekly task would you automate first (report refresh, data cleanup, status emails, file renaming)",
+  "image_type": "none",
+  "why": "Simple A/B/C/D poll-style question is easy to answer in one comment, and the parity-check tip adds a practical takeaway.",
+  "hook": "Friday poll: what would you automate first?",
+  "alt_hook": "What is the one task you wish would just do itself?",
+  "first_comment": "Bonus tip: before you trust any new script, keep the old process running once and diff the two outputs.",
+  "alt_text": "",
+  "sources": []
+}
