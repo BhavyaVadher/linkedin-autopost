@@ -1,0 +1,25 @@
+Free weekend project: build a data profiler in 13 lines.
+
+Before you trust any CSV, ask it 3 questions:
+→ How many rows?
+→ How many blanks per column?
+→ Any duplicate IDs?
+
+That's it. No pandas, no install. Just Python's built-in csv module and Counter.
+
+I ran this on a tiny orders file. It caught a missing region, a missing amount and a duplicate order ID in under a second.
+
+Why bother?
+Bad data rarely crashes anything. It quietly gives you a wrong number in a dashboard. A tiny check like this catches it before anyone sees it.
+
+Weekend plan:
+1. Grab any CSV you have (or make 10 rows)
+2. Write the 13 lines
+3. Add one more check (negative amounts? weird dates?)
+4. Save it. Run it on every new file.
+
+I work in banking tech, and the boring checks are the ones that save me the most time.
+
+What is the first check you run on a new dataset?
+
+#Python #DataQuality #DataAnalytics #Automation #LearnToCode

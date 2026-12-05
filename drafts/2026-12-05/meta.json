@@ -1,0 +1,11 @@
+{
+  "topic": "Saturday weekend mini-project: a 13-line Python CSV profiler (rows, blanks, duplicate IDs) using only the standard library",
+  "image_type": "code",
+  "image_size": [1200, 800],
+  "why": "A concrete, beginner-friendly project with real runnable code and a closing question every data person can answer.",
+  "hook": "Free weekend project: build a data profiler in 13 lines.",
+  "alt_hook": "Your CSV is lying to you. Here is a 13-line lie detector.",
+  "first_comment": "Tip: once the 3 checks work, wrap them in a function and run it on every new file you receive.",
+  "alt_text": "Dark code editor showing a 13-line Python script that profiles a CSV, with terminal output: 7 rows, 1 blank region, 1 blank amount, duplicate id 1005.",
+  "sources": []
+}
