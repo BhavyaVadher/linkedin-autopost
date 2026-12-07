@@ -1,0 +1,21 @@
+Most job searches don't fail. They go quiet.
+
+I've seen this a lot: you apply, you wait, you forget.
+Then two weeks later you're guessing what happened.
+
+Here's the fix. It's boring and it works.
+
+→ Keep one sheet: company, role, date applied, status
+→ After 7 days with no reply, send one short follow-up
+→ Message a real person (recruiter or hiring manager), not a generic inbox
+→ Two lines max: who you are, why this role, one result you've delivered
+
+In the picture, a tiny Python script reads my sheet and tells me who is due a nudge. Five lines of logic. No tool needed, a spreadsheet filter does the same.
+
+A follow-up isn't pushy. It's often what moves your name from the pile to the top of the inbox.
+
+The job market in Canada is slow right now, so small habits like this matter more than another resume rewrite.
+
+How do you track your applications today? Sheet, Notion, or memory?
+
+#JobSearch #CareerAdvice #Python #Toronto #DataAnalytics

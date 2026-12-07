@@ -1,0 +1,14 @@
+{
+  "topic": "Monday job-search tip: track applications and follow up after 7 days",
+  "image_type": "code",
+  "image_size": [
+    1200,
+    780
+  ],
+  "why": "Relatable pain (silence after applying) with a concrete 4-step habit and a real script screenshot.",
+  "hook": "Most job searches don't fail. They go quiet.",
+  "alt_hook": "Your application isn't rejected. It's buried.",
+  "first_comment": "Free tip: a spreadsheet filter on 'status = applied' and 'days since applied > 7' does the same job as the script.",
+  "alt_text": "Code editor showing a short Python script that lists job applications older than 7 days, with terminal output listing three companies to follow up with.",
+  "sources": []
+}
