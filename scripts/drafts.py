@@ -75,9 +75,9 @@ def tg_send_draft(num, text, png, issue_url):
         return
     kb = json.dumps({"inline_keyboard": [[{"text": "✅ Approve & post", "callback_data": f"li:approve:{num}"},
                                           {"text": "❌ Skip", "callback_data": f"li:skip:{num}"}]]})
-    msg = f"[LinkedIn draft #{num}]\n\n{text}\n\n(To change the wording, edit it in the issue first: {issue_url})"
+    msg = f"LinkedIn draft:\n\n{text}"
     if png and png.exists():
-        tg("sendPhoto", {"chat_id": c["chat_id"], "caption": f"[LinkedIn draft #{num}] image"},
+        tg("sendPhoto", {"chat_id": c["chat_id"]},
            files={"photo": ("card.png", png.read_bytes())})
     tg("sendMessage", {"chat_id": c["chat_id"], "text": msg[:4000], "reply_markup": kb,
                        "disable_web_page_preview": "true"})
@@ -242,7 +242,7 @@ def act(issue, words):
         comment(num, "Skipped — nothing was posted.")
         sh("gh", "issue", "close", str(num), "--reason", "not planned")
         log_line(draft, "skipped")
-        return "Skipped — nothing was posted."
+        return "LinkedIn post skipped"
     if not words.startswith(("approve", "post", "yes")):
         return "ignored"
     token = os.environ.get("LINKEDIN_TOKEN", "").strip()
@@ -274,7 +274,7 @@ def act(issue, words):
     comment(num, f"Posted to LinkedIn: {url}{note}")
     sh("gh", "issue", "close", str(num), "--reason", "completed")
     log_line(draft, "posted", url)
-    return f"Posted to LinkedIn: {url}" + (f"\n\nSuggested first comment (paste it within the first hour):\n{first}" if first else "")
+    return "LinkedIn post live"
 
 
 def handle_update(u, c):
@@ -296,12 +296,12 @@ def handle_update(u, c):
     except Exception:
         issue = None
     if not issue or issue["state"] != "OPEN" or "draft" not in [l["name"] for l in issue["labels"]]:
-        tg_note(f"[LinkedIn #{num}] already handled - nothing done."); return
+        tg_note("Already done"); return
     try:
         result = act(issue, word)
     except SystemExit:
         return
-    tg_note(f"[LinkedIn #{num}] {result}")
+    tg_note(result)
 
 
 def open_drafts():
