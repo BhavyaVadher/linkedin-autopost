@@ -132,6 +132,17 @@ def make_image(d: pathlib.Path, meta: dict):
     card.html (rendered; meta "image_size": [w, h], default 1080x1350) -> meta "screenshot_url" (real page screenshot)
     -> a card.png the routine made itself (real chart / licensed photo). No image -> text-only post."""
     size = tuple(meta.get("image_size") or (1080, 1350))
+    if meta.get("headline") and not (d / "card.png").exists():
+        try:
+            import headline
+            png, credit = headline.make(meta, d / "card.png")
+            if credit:
+                meta.setdefault("sources", []).append(credit)
+                meta["first_comment"] = ((meta.get("first_comment") or "") + " " + credit).strip()
+                (d / "meta.json").write_text(json.dumps(meta, indent=2))
+            return png
+        except Exception as e:
+            print("headline image failed:", e)
     if (d / "card.html").exists():
         return render(d / "card.html", size)
     if meta.get("screenshot_url"):
