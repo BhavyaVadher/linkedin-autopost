@@ -1,0 +1,18 @@
+Google's new image AI splits your picture into editable layers.
+
+Nano Banana 3 launched on Dec 8.
+
+→ Pick an object with a tap, a doodle or a prompt, and edit only that
+→ Background, objects and text become separate layers
+→ Transparent backgrounds for stickers and icons
+→ Upscaling up to 8K
+
+It's in the Gemini app and Google AI Studio, plus tools like Adobe and Figma.
+
+My take, as someone in banking tech who builds reports and automation: the interesting part isn't the pretty pictures. It's the layers.
+
+AI output you can edit piece by piece is output you can actually fix. Same lesson as any data pipeline: one big blob is hard to trust, small checkable parts are easy.
+
+Would you use layered AI edits in your daily work, or is it still a toy for you?
+
+#AI #Google #Gemini #Tech #GenerativeAI

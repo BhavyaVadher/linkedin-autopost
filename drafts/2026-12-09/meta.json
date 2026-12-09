@@ -1,0 +1,18 @@
+{
+  "topic": "Daily tech update: Google launches Nano Banana 3 image model with layer-based editing (Dec 8, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_query": "Google headquarters Googleplex Mountain View",
+    "lines": [[["GOOGLE'S NEW AI","w"]], [["SPLITS IMAGES INTO","w"]], [["EDITABLE LAYERS","y"]]]
+  },
+  "why": "A concrete, visual AI launch from a big name with a practical angle (editable output) that invites opinions from builders.",
+  "hook": "Google's new image AI splits your picture into editable layers.",
+  "alt_hook": "Google just made AI images editable layer by layer.",
+  "first_comment": "",
+  "alt_text": "Google headquarters building with the headline: Google's new AI splits images into editable layers.",
+  "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/",
+    "https://qz.com/google-nano-banana-3-ai-image-model-layers-120826"
+  ]
+}
