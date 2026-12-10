@@ -3,16 +3,36 @@
   "image_type": "headline",
   "headline": {
     "photo_query": "MIT Great Dome Cambridge campus",
-    "lines": [[["GOOGLE IS PUTTING A","w"]], [["QUANTUM COMPUTER","y"]], [["INSIDE MIT","w"]]]
+    "lines": [
+      [
+        [
+          "GOOGLE IS PUTTING A",
+          "w"
+        ]
+      ],
+      [
+        [
+          "QUANTUM COMPUTER",
+          "y"
+        ]
+      ],
+      [
+        [
+          "INSIDE MIT",
+          "w"
+        ]
+      ]
+    ]
   },
   "why": "A big-name quantum hardware first with a clear 'wait, what?' factor, plus a security angle that banking and tech people care about.",
   "hook": "Google is putting a quantum computer inside MIT",
   "alt_hook": "Google just moved quantum computing out of the cloud and onto a campus",
-  "first_comment": "",
+  "first_comment": "Photo: King of Hearts (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Cambridge_skyline_November_2016_panorama.jpg",
   "alt_text": "Photo of the MIT campus in Cambridge with a black headline band reading: Google is putting a quantum computer inside MIT.",
   "sources": [
     "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
     "https://www.eurekalert.org/news-releases/1155269",
-    "https://interestingengineering.com/science/google-commercial-quantum-computer-mit-2028"
+    "https://interestingengineering.com/science/google-commercial-quantum-computer-mit-2028",
+    "Photo: King of Hearts (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Cambridge_skyline_November_2016_panorama.jpg"
   ]
 }
