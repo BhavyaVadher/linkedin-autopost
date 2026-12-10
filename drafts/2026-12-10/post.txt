@@ -1,0 +1,16 @@
+Google is putting a quantum computer inside MIT
+
+MIT and Google Quantum AI announced a multi-year deal this week.
+
+→ A Google quantum computer will sit in MIT's new Quantum Systems Laboratory in Cambridge
+→ It's Google's first on-premises deployment at an outside customer
+→ Google builds, runs and maintains it; MIT researchers get access, expected in 2028
+→ Financial terms weren't shared
+
+Until now, most people reached quantum hardware through the cloud. This moves it into a campus lab.
+
+My take from banking tech: I'm not touching a quantum computer anytime soon. But the shift from "rent time in the cloud" to "hardware on site" usually means the tech is getting serious. Security teams should be planning for post-quantum encryption well before this is routine.
+
+Do you think quantum shows up in everyday enterprise work by 2030, or is it still a research story?
+
+#Quantum #Google #MIT #Technology #Cybersecurity
