@@ -1,0 +1,17 @@
+Amazon just booked up to 70 rocket launches for its satellites
+
+Amazon Leo signed an expanded deal with Relativity Space for its Terran R rocket.
+
+→ 28 firm launches, with room for up to 70
+→ First Leo missions on Terran R expected in 2028
+→ Amazon now has 200+ launches under contract across providers
+
+Terran R hasn't flown yet. Its debut is planned for 2027.
+
+My take, as someone in banking tech: this is vendor risk management at rocket scale. Amazon isn't betting on one launcher. It's spreading the risk so one delay doesn't stall the whole project.
+
+Same idea works in data and automation. One pipeline, one tool, one person who knows how it works? That's a single point of failure.
+
+Where in your stack are you still relying on a single provider?
+
+#TechNews #Amazon #SpaceTech #RiskManagement #Automation

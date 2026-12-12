@@ -1,0 +1,22 @@
+{
+  "topic": "Daily tech update: Amazon Leo expands Relativity Space deal for Terran R launches, 28 firm and up to 70 (Dec 10, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_query": "Relativity Space Terran 1 rocket launch",
+    "lines": [
+      [["AMAZON JUST BOOKED","w"]],
+      [["UP TO 70 ROCKET","y"]],
+      [["LAUNCHES FOR LEO","w"]]
+    ]
+  },
+  "why": "A big 'wait, what?' space and Big Tech deal with clear numbers, plus a relatable vendor-risk angle that invites comments.",
+  "hook": "Amazon just booked up to 70 rocket launches for its satellites",
+  "alt_hook": "Amazon now has 200+ rocket launches under contract",
+  "first_comment": "",
+  "alt_text": "Photo of a Relativity Space rocket with a black headline band reading: Amazon just booked up to 70 rocket launches for Leo.",
+  "sources": [
+    "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches",
+    "https://www.bloomberg.com/news/articles/2026-12-10/amazon-buys-70-launches-from-relativity-space-for-leo-satellites",
+    "https://www.satellitetoday.com/launch/2026/12/10/amazons-launch-buying-continues-with-relativity-deal/"
+  ]
+}
