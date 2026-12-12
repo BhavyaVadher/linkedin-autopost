@@ -14,3 +14,4 @@
 | 2026-12-09 | posted | https://www.linkedin.com/feed/update/urn:li:share:7536434155606245376/ |
 | 2026-12-10 | posted | https://www.linkedin.com/feed/update/urn:li:share:7536820127158386689/ |
 | 2026-12-11 | skipped |  |
+| 2026-12-12 | skipped |  |
