@@ -1,0 +1,15 @@
+Nvidia will stop selling some AI chips and keep owning them
+
+Nvidia says it will keep ownership of the systems it supplies to regional cloud providers, for their whole useful life.
+
+The providers run the hardware but don't own it. They also have to disclose who is using it and get any needed export licences.
+
+It starts with Vera Rubin, and it's Nvidia's answer to chip-smuggling concerns.
+
+My take, from banking tech: this is the old "own it vs rent it" question, now at chip scale. Renting gives the owner control and audit trails. It also changes who holds the risk, the cash flow and the leverage.
+
+For anyone building on small GPU clouds, it's worth watching how "regional cloud provider" ends up defined.
+
+Would you rather rent AI compute with strings attached, or own it and carry the risk?
+
+#Nvidia #AI #CloudComputing #Semiconductors #Tech

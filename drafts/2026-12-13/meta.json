@@ -1,0 +1,22 @@
+{
+  "topic": "Daily tech update: Nvidia to retain ownership of AI systems supplied to regional cloud providers to curb chip smuggling (Dec 10, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_query": "Nvidia headquarters Santa Clara",
+    "lines": [
+      [["NVIDIA WILL KEEP","w"]],
+      [["OWNING ITS AI","y"],[" CHIPS","w"]],
+      [["INSTEAD OF SELLING","w"]]
+    ]
+  },
+  "why": "A surprising business-model shift from the biggest name in AI hardware, with a relatable own-vs-rent angle that invites comments.",
+  "hook": "Nvidia will stop selling some AI chips and keep owning them",
+  "alt_hook": "Nvidia is switching from selling AI chips to keeping them",
+  "first_comment": "",
+  "alt_text": "Photo of Nvidia's headquarters with a black headline band reading: Nvidia will keep owning its AI chips instead of selling.",
+  "sources": [
+    "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+    "https://finance.yahoo.com/technology/ai/articles/nvidia-tackle-chip-smuggling-leasing-174954326.html",
+    "https://www.japantimes.co.jp/business/2026/12/11/companies/nvidia-chip-curbs-smuggling/"
+  ]
+}
