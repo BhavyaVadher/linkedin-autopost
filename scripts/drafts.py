@@ -26,6 +26,7 @@ import linkedin  # noqa: E402
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 REF = os.environ.get("GITHUB_REF_NAME", "main")
+LISTENER = False   # True inside tg-listen (the Telegram button listener)
 START, END = "<!-- POST:START -->", "<!-- POST:END -->"
 
 
@@ -158,47 +159,69 @@ def read_meta(d: pathlib.Path) -> dict:
     return json.loads(p.read_text()) if p.exists() else {}
 
 
+def open_one(d: pathlib.Path, listen=True):
+    """Render the image, open the approval issue and send the draft to Telegram."""
+    meta = read_meta(d)
+    png = make_image(d, meta)
+    text = (d / "post.txt").read_text().strip()
+    img_md = ""
+    if png and png.exists():
+        rel = png.relative_to(ROOT).as_posix()
+        img_md = f"![post image](https://github.com/{REPO}/blob/{REF}/{rel}?raw=true)\n\n"
+    sources = "\n".join(f"- {s}" for s in meta.get("sources", [])) or "- (none)"
+    body = (
+        f"<!-- DRAFT:{d.name} REF:{REF} -->\n"
+        f"**Topic:** {meta.get('topic', '')}\n\n"
+        f"{meta.get('why', '')}\n\n"
+        f"{img_md}"
+        "Reply **approve** to post it to LinkedIn now, or **skip** to discard. "
+        "To change the wording, edit the text between the lines below first, then reply approve.\n\n"
+        f"{START}\n```text\n{text}\n```\n{END}\n\n"
+        f"**Alternative hook:** {meta.get('alt_hook', '')}\n\n"
+        f"**Suggested first comment:** {meta.get('first_comment', '') or '(none)'}\n\n"
+        f"**Sources:**\n{sources}\n"
+    )
+    title = f"LinkedIn draft {d.name}: {meta.get('hook', text.splitlines()[0])[:80]}"
+    url = sh("gh", "issue", "create", "--title", title, "--body", body, "--label", "draft",
+             "--assignee", REPO.split("/")[0], capture=True).strip()
+    (d / "issue.txt").write_text(url + "\n")
+    tg_send_draft(url.rstrip("/").split("/")[-1], text, png, url)
+    if listen:   # never from inside the listener: a new listener run would cancel the current one
+        sh("gh", "workflow", "run", "telegram-listen.yml", check=False)   # start listening for the Approve / Skip tap
+    print("Opened", url)
+
+
+def commit_drafts(msg):
+    sh("git", "config", "user.name", "github-actions[bot]")
+    sh("git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+    sh("git", "add", "drafts")
+    sh("git", "commit", "-m", msg)
+    sh("git", "pull", "--rebase", "--quiet")
+    sh("git", "push")
+
+
 def open_issues():
+    """Open the day's main draft. Backup drafts (meta "backup": true, folders DATE-b, DATE-c) wait for a Skip."""
     ensure_label("draft", "a78bfa", "LinkedIn draft waiting for approval")
     changed = False
     for post in sorted(ROOT.glob("drafts/*/post.txt")):
         d = post.parent
-        if (d / "issue.txt").exists():
+        if (d / "issue.txt").exists() or read_meta(d).get("backup"):
             continue
-        meta = read_meta(d)
-        png = make_image(d, meta)
-        text = post.read_text().strip()
-        img_md = ""
-        if png and png.exists():
-            rel = png.relative_to(ROOT).as_posix()
-            img_md = f"![post image](https://github.com/{REPO}/blob/{REF}/{rel}?raw=true)\n\n"
-        sources = "\n".join(f"- {s}" for s in meta.get("sources", [])) or "- (none)"
-        body = (
-            f"<!-- DRAFT:{d.name} REF:{REF} -->\n"
-            f"**Topic:** {meta.get('topic', '')}\n\n"
-            f"{meta.get('why', '')}\n\n"
-            f"{img_md}"
-            "Reply **approve** to post it to LinkedIn now, or **skip** to discard. "
-            "To change the wording, edit the text between the lines below first, then reply approve.\n\n"
-            f"{START}\n```text\n{text}\n```\n{END}\n\n"
-            f"**Alternative hook:** {meta.get('alt_hook', '')}\n\n"
-            f"**Suggested first comment:** {meta.get('first_comment', '') or '(none)'}\n\n"
-            f"**Sources:**\n{sources}\n"
-        )
-        title = f"LinkedIn draft {d.name}: {meta.get('hook', text.splitlines()[0])[:80]}"
-        url = sh("gh", "issue", "create", "--title", title, "--body", body, "--label", "draft",
-                 "--assignee", REPO.split("/")[0], capture=True).strip()
-        (d / "issue.txt").write_text(url + "\n")
-        tg_send_draft(url.rstrip("/").split("/")[-1], text, png, url)
-        sh("gh", "workflow", "run", "telegram-listen.yml", check=False)   # start listening for the Approve / Skip tap
+        open_one(d)
         changed = True
-        print("Opened", url)
     if changed:
-        sh("git", "config", "user.name", "github-actions[bot]")
-        sh("git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-        sh("git", "add", "drafts")
-        sh("git", "commit", "-m", "Render draft image(s) and open approval issue(s)")
-        sh("git", "push")
+        commit_drafts("Render draft image(s) and open approval issue(s)")
+
+
+def next_backup(draft):
+    """After a Skip: the next unused backup draft of the same day (DATE-b, then DATE-c, ...)."""
+    sh("git", "pull", "--rebase", "--quiet", check=False)
+    day = draft[:10]
+    for d in sorted(ROOT.glob(f"drafts/{day}-*/")):
+        if (d / "post.txt").exists() and not (d / "issue.txt").exists() and d.name != draft:
+            return d
+    return None
 
 
 def extract_post(body: str) -> str:
@@ -242,7 +265,13 @@ def act(issue, words):
         comment(num, "Skipped — nothing was posted.")
         sh("gh", "issue", "close", str(num), "--reason", "not planned")
         log_line(draft, "skipped")
-        return "LinkedIn post skipped"
+        nxt = next_backup(draft)
+        if not nxt:
+            return "LinkedIn post skipped - no more drafts today"
+        ensure_label("draft", "a78bfa", "LinkedIn draft waiting for approval")
+        open_one(nxt, listen=not LISTENER)
+        commit_drafts(f"Skip {draft}: open backup draft {nxt.name}")
+        return "LinkedIn post skipped - new draft sent"
     if not words.startswith(("approve", "post", "yes")):
         return "ignored"
     token = os.environ.get("LINKEDIN_TOKEN", "").strip()
@@ -329,6 +358,8 @@ def tg_listen():
     """Long-poll Telegram for Approve / Skip taps for up to ~5h40m while a draft is open, then hand over to a fresh run.
     Answers a tap within seconds. Public repo, so Actions minutes are free."""
     import time
+    global LISTENER
+    LISTENER = True
     c = tg_conf()
     if not c:
         print("no TELEGRAM_JSON"); return
