@@ -1,0 +1,17 @@
+OpenAI's new model can watch video and hear audio directly
+
+OpenAI just launched GPT-6.3 Astra in ChatGPT, Codex and the API.
+
+→ It takes in sound and video natively, no transcripts or still frames in between
+→ API price stays at $8 in / $40 out per million tokens
+→ OpenAI says it's 25% faster, with 3x more included usage on Plus, Pro and Business
+
+It landed only weeks after GPT-6.2, which got a mixed reception. Fast cycles, fast feedback.
+
+My take from banking tech: the interesting part isn't the benchmark. It's that video and audio become plain inputs. Think call recordings, screen recordings, training sessions, all searchable without a transcription step. But same price means the real cost is still checking the output.
+
+Whatever the model, I'd keep one habit: test it on your own messy files before trusting a demo.
+
+What would you point a video-capable model at first?
+
+#AI #OpenAI #GPT #Automation #Tech

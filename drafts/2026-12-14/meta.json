@@ -1,0 +1,18 @@
+{
+  "topic": "Daily tech update: OpenAI launches GPT-6.3 Astra with native audio and video input (Dec 11, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_query": "OpenAI headquarters San Francisco",
+    "lines": [[["OPENAI'S NEW MODEL CAN","w"]], [["WATCH VIDEO","y"],[" AND HEAR","w"]], [["AUDIO DIRECTLY","w"]]]
+  },
+  "why": "Big-name model launch from the biggest AI brand, with a concrete new capability and a practical question that invites comments.",
+  "hook": "OpenAI's new model can watch video and hear audio directly",
+  "alt_hook": "OpenAI just shipped GPT-6.3 Astra, and it skips the transcript",
+  "first_comment": "",
+  "alt_text": "Photo of OpenAI's San Francisco headquarters with a black headline band reading: OpenAI's new model can watch video and hear audio directly.",
+  "sources": [
+    "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+    "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+    "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+  ]
+}
