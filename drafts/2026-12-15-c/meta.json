@@ -1,0 +1,46 @@
+{
+  "topic": "Daily tech update: Cloudflare signs $8.6B+ seven-year CPU compute deal with an unnamed US AI company (Dec 14, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "server rack",
+      "data center servers",
+      "computer server"
+    ],
+    "lines": [
+      [
+        [
+          "CLOUDFLARE SIGNS",
+          "w"
+        ]
+      ],
+      [
+        [
+          "$8.6 BILLION",
+          "y"
+        ],
+        [
+          " AI DEAL",
+          "w"
+        ]
+      ],
+      [
+        [
+          "FOR CPUS, NOT GPUS",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Big dollar figure plus a counterintuitive twist (CPUs, not GPUs) and an AI-agents angle.",
+  "hook": "Cloudflare just signed an $8.6 billion deal for... CPUs",
+  "alt_hook": "The biggest AI deal this week isn't about GPUs",
+  "first_comment": "",
+  "alt_text": "Photo of server racks in a data center with a black headline band reading: Cloudflare signs $8.6 billion AI deal for CPUs, not GPUs.",
+  "sources": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+    "https://qz.com/cloudflare-ai-computing-deal-8-6-billion-121526",
+    "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+  ],
+  "backup": true
+}

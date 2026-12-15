@@ -1,0 +1,13 @@
+Cloudflare just signed an $8.6 billion deal for... CPUs
+
+Cloudflare announced a seven-year deal worth more than $8.6 billion with an unnamed US AI company. It's the first time it has set aside hardware for a single customer.
+
+Most of it, $7.9 billion, is CPU compute, not GPUs. CEO Matthew Prince says the customer expects AI agents to bring a big jump in traffic.
+
+My take: everyone talks about GPUs for training. Agents that browse, call APIs and run workflows also need a lot of plain compute around them.
+
+The boring layer might be where a lot of the money goes.
+
+Are agents going to need more CPUs than GPUs in the long run?
+
+#AI #Cloudflare #AIAgents #Cloud #Tech

@@ -1,0 +1,13 @@
+ChatGPT can now drive your Mac while you talk to it
+
+OpenAI launched Skydive on Dec 14. It streams live video of your screen to the model, not screenshots, so it can click, type and move between apps as things change.
+
+OpenAI says it reacts up to 26x faster than its old computer-use tool. That's their number, not an independent test. It's Mac only for now, for Pro and Business Premium users.
+
+My take, from banking tech: I spend a lot of time making repetitive screen work run on its own. The real test for tools like this isn't speed. It's whether the output is repeatable and you can prove it.
+
+Fast and unpredictable is a demo. Fast and checkable is a tool.
+
+Would you let an AI click through your daily work if you could stop it by moving the mouse?
+
+#AI #OpenAI #ChatGPT #Automation #Tech

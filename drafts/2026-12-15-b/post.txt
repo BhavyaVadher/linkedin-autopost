@@ -1,0 +1,13 @@
+DeepSeek trained a new model on Nvidia AND Huawei chips
+
+DeepSeek released V4.1-Flash-1214 on Dec 14 and says it was jointly trained on Nvidia and Huawei Ascend 950DT GPUs. It didn't say the split, or which Nvidia chips.
+
+Its own tests show 61.1% on Terminal-Bench 4.1, up from 39.2% for the last version. Weights are free on Hugging Face. Those scores are DeepSeek's own claims.
+
+My take: the headline isn't the benchmark. It's that a top lab now trains on two chip stacks at once. Anyone who has migrated old systems knows how hard it is to get two platforms to behave the same.
+
+If the tooling works, hardware choice stops being a lock-in.
+
+Do you think chip independence matters more than raw model quality?
+
+#AI #DeepSeek #Nvidia #Huawei #Tech

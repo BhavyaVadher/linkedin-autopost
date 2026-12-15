@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: DeepSeek V4.1-Flash-1214 jointly trained on Nvidia and Huawei Ascend 950DT chips (Dec 14, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "Nvidia GPU",
+      "graphics card",
+      "data center servers"
+    ],
+    "lines": [
+      [
+        [
+          "DEEPSEEK TRAINED ONE",
+          "w"
+        ]
+      ],
+      [
+        [
+          "MODEL ON NVIDIA",
+          "y"
+        ]
+      ],
+      [
+        [
+          "AND HUAWEI CHIPS",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Chips plus China plus a surprising detail (two rival stacks) is a story tech people debate; includes a practical migration angle.",
+  "hook": "DeepSeek trained a new model on Nvidia AND Huawei chips",
+  "alt_hook": "DeepSeek just trained one model on two rival chip stacks",
+  "first_comment": "",
+  "alt_text": "Photo of a GPU graphics chip with a black headline band reading: DeepSeek trained one model on Nvidia and Huawei chips.",
+  "sources": [
+    "https://qz.com/deepseek-flash-model-nvidia-huawei-chips-121426",
+    "https://en.sedaily.com/world/2026/12/15/deepseek-trains-top-model-with-nvidia-and-huawei-chips",
+    "https://www.theneuron.ai/news/deepseek-ai-model-nvidia-huawei-chips/"
+  ],
+  "backup": true
+}
