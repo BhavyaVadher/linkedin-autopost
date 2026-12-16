@@ -1,0 +1,13 @@
+Google's new AI can turn your hum into a full song
+
+Google launched Lyria 4 on Dec 15. You can start from a hummed melody or an audio sample, and it builds a track up to five minutes long.
+
+The part I like: you can swap the drums, bass, keys or vocals without regenerating the whole song. Before it makes any audio, the model drafts a plan with sections, tempo and instruments.
+
+My take, from banking tech: planning first, then editing one piece at a time, is how good automation works too. You never rerun the whole pipeline to fix one step.
+
+Iterating on one piece beats starting over every time.
+
+Would you use AI to edit music, or only to generate it?
+
+#AI #Google #Lyria #GenerativeAI #Tech

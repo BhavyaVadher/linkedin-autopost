@@ -1,0 +1,11 @@
+Claude can now build custom widgets for your home screen
+
+Anthropic launched Claude-built Home Screen widgets in beta on iPhone, iPad and Android. You describe a widget in chat, tweak it with follow-ups, and pin it to your home screen.
+
+Examples shown: a meeting-prep card, a launch countdown, a pickleball scoreboard. It's for Pro, Max and Ultra subscribers. Each widget can use one connected app or site you approve. Sharing isn't supported yet.
+
+My take, from banking tech: this is the "describe it, get a working tool" idea moving to your phone. The question is still who checks what the tool does.
+
+What widget would you ask for first?
+
+#AI #Claude #Anthropic #Mobile #Tech

@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Google launches Lyria 4 AI music model with stem swapping and hum-to-song (Dec 15, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "music studio mixing console",
+      "music studio",
+      "headphones"
+    ],
+    "lines": [
+      [
+        [
+          "GOOGLE'S AI TURNS",
+          "w"
+        ]
+      ],
+      [
+        [
+          "YOUR HUM INTO",
+          "y"
+        ]
+      ],
+      [
+        [
+          "A FULL SONG",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Fun, relatable AI launch anyone can picture, with a clear new capability (edit one instrument at a time).",
+  "hook": "Google's new AI can turn your hum into a full song",
+  "alt_hook": "Google's Lyria 4 lets you swap the drums in an AI song",
+  "first_comment": "",
+  "alt_text": "Photo of a music studio with a black headline band reading: Google's AI turns your hum into a full song.",
+  "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+    "https://www.neowin.net/news/google-announces-lyria-4-with-longer-music-generation-and-more-granular-editing-controls/",
+    "https://www.androidauthority.com/google-lyria-4-released-flow-music-3746731/",
+    "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+  ]
+}

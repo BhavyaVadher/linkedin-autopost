@@ -1,0 +1,11 @@
+Google's Gemini now runs errands for you, for free
+
+Google rolled out a redesigned Gemini agent on Dec 14. It lives in a new Agent tab, keeps one continuous chat, and works across Gmail and Calendar.
+
+It can draft replies, compare prices, and in the US even call local businesses and check out with Google Pay. Google says it stays quiet unless something is worth a nudge. It's launching in the US, Canada, Australia and South Korea.
+
+My take, from banking tech: an agent that can act on your behalf is only as useful as the trust around it. Access, logs and an undo button matter more than the demo.
+
+Would you let an AI agent check out for you?
+
+#AI #Gemini #Google #AIAgents #Tech

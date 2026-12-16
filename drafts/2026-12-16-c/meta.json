@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Anthropic launches Claude-built Home Screen widgets in beta on iOS and Android (Dec 14-15, 2026)",
+  "image_type": "headline",
+  "backup": true,
+  "headline": {
+    "photo_queries": [
+      "smartphone home screen",
+      "smartphone",
+      "mobile phone"
+    ],
+    "lines": [
+      [
+        [
+          "CLAUDE CAN NOW",
+          "w"
+        ]
+      ],
+      [
+        [
+          "BUILD WIDGETS",
+          "y"
+        ]
+      ],
+      [
+        [
+          "FOR YOUR PHONE",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Relatable phone feature, easy to picture, invites a 'what would you build' reply.",
+  "hook": "Claude can now build custom widgets for your home screen",
+  "alt_hook": "Describe a widget in chat and Claude puts it on your home screen",
+  "first_comment": "",
+  "alt_text": "Photo of a smartphone with a black headline band reading: Claude can now build widgets for your phone.",
+  "sources": [
+    "https://tech.yahoo.com/ai/claude/articles/claude-now-lets-create-widgets-122420772.html",
+    "https://www.unite.ai/anthropic-launches-claude-built-home-screen-widgets-in-beta/",
+    "https://www.tweaktown.com/news/115295/anthropics-claude-can-now-build-custom-home-screen-widgets-for-iphone-and-android/index.html"
+  ]
+}

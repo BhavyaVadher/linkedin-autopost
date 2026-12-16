@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Google launches free proactive Gemini agent in the Gemini app (Dec 14, 2026)",
+  "image_type": "headline",
+  "backup": true,
+  "headline": {
+    "photo_queries": [
+      "Google Pixel phone",
+      "smartphone",
+      "mobile phone"
+    ],
+    "lines": [
+      [
+        [
+          "GOOGLE'S GEMINI",
+          "w"
+        ]
+      ],
+      [
+        [
+          "NOW RUNS ERRANDS",
+          "y"
+        ]
+      ],
+      [
+        [
+          "FOR YOU, FREE",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Big-name agent launch with a vivid capability and a trust question people will debate.",
+  "hook": "Google's Gemini now runs errands for you, for free",
+  "alt_hook": "Gemini can now call businesses and check out for you",
+  "first_comment": "",
+  "alt_text": "Photo of a smartphone with a black headline band reading: Google's Gemini now runs errands for you, free.",
+  "sources": [
+    "https://9to5google.com/2026/12/14/gemini-app-agent/",
+    "https://www.androidheadlines.com/2026/12/google-gemini-agent-proactive-assistant-gemini-live.html",
+    "https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/"
+  ]
+}
