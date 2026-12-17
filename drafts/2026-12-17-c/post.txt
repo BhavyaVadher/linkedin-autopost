@@ -1,0 +1,11 @@
+Samsung just put $133 billion on Texas chip fabs
+
+Samsung said on Dec 16 it is raising its planned Texas investment to as much as $133 billion, up from more than $37 billion. That adds three more fabs in Taylor for 2nm-class chips and HBM base dies, the memory that feeds AI GPUs.
+
+"Up to" matters: it is a ceiling on planned spending, not cash already spent. Its first Taylor fab targets mass production in 2027.
+
+My take, from banking tech: AI runs on physical things. Chips and memory set the pace, and models only move as fast as they get built.
+
+Do you think US chip plants can hit these timelines?
+
+#AI #Semiconductors #Samsung #HBM #Tech

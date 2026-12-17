@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Samsung raises Texas chip investment to up to $133B with three more Taylor fabs (Dec 16, 2026)",
+  "image_type": "headline",
+  "backup": true,
+  "headline": {
+    "photo_queries": [
+      "Samsung semiconductor wafer",
+      "semiconductor wafer",
+      "microchip"
+    ],
+    "lines": [
+      [
+        [
+          "SAMSUNG JUST PUT",
+          "w"
+        ]
+      ],
+      [
+        [
+          "$133 BILLION",
+          "y"
+        ]
+      ],
+      [
+        [
+          "ON TEXAS CHIPS",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "A giant number tied to the chips that power AI, easy to picture and discuss.",
+  "hook": "Samsung just put $133 billion on Texas chip fabs",
+  "alt_hook": "The AI boom is being poured in concrete in Texas",
+  "first_comment": "",
+  "alt_text": "Photo of semiconductor wafers with a black headline band reading: Samsung just put $133 billion on Texas chips.",
+  "sources": [
+    "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+    "https://letsdatascience.com/news/samsung-raises-texas-chip-investment-to-133-billion-for-thre-f944e1dc",
+    "https://finance.biggo.com/news/b8e31cf9-e2eb-4b57-ba9f-80a157e714c9"
+  ]
+}

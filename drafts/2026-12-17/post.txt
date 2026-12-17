@@ -1,0 +1,11 @@
+This robot AI just worked for 7 minutes without help
+
+Physical Intelligence unveiled π1, a new model for robots, on Dec 16. The company says it can handle multi-step tasks for nearly seven minutes on its own. Its model from eight months ago managed 39 seconds.
+
+Reuters also reported a raise of more than $1.5 billion at a $20.6 billion valuation. Demos include unpacking groceries and putting away laundry.
+
+My take, from banking tech: long tasks are where it gets real. Anyone can demo 30 seconds. The test is whether step 40 still works after step 1 went slightly wrong, same as any automation pipeline I've built.
+
+Would you trust a robot with a 7-minute chore in your home?
+
+#AI #Robotics #PhysicalAI #Tech #Startups

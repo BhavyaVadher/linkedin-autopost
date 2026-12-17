@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Anthropic reportedly in talks for ~$17B financing to buy Nvidia chips (Dec 16, 2026)",
+  "image_type": "headline",
+  "backup": true,
+  "headline": {
+    "photo_queries": [
+      "Nvidia GPU",
+      "graphics card",
+      "data center servers"
+    ],
+    "lines": [
+      [
+        [
+          "ANTHROPIC WANTS",
+          "w"
+        ]
+      ],
+      [
+        [
+          "$17 BILLION",
+          "y"
+        ]
+      ],
+      [
+        [
+          "FOR NVIDIA CHIPS",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Huge number, big names, and a finance angle that fits a banking-tech audience.",
+  "hook": "Anthropic is reportedly lining up $17B to buy Nvidia chips",
+  "alt_hook": "AI compute is now bought with billion-dollar debt deals",
+  "first_comment": "",
+  "alt_text": "Photo of GPU hardware with a black headline band reading: Anthropic wants $17 billion for Nvidia chips.",
+  "sources": [
+    "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic",
+    "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Anthropic-in-talks-for-17-billion-financing-to-buy-Nvidia-chips-source-says-54963462/",
+    "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html"
+  ]
+}
