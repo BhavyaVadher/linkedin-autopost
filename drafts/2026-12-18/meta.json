@@ -1,0 +1,41 @@
+{
+  "topic": "Daily tech update: Google DeepMind launches Gemini Titanium, a cyber-defense model for vetted partners only (Dec 16, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "cybersecurity code screen",
+      "computer security",
+      "server room"
+    ],
+    "lines": [
+      [
+        [
+          "GOOGLE BUILT AN AI",
+          "w"
+        ]
+      ],
+      [
+        [
+          "YOU CAN'T USE",
+          "y"
+        ]
+      ],
+      [
+        [
+          "IT HUNTS HACKERS' BUGS",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "A frontier AI model deliberately withheld from the public is a rare, curiosity-driving angle for tech people.",
+  "hook": "Google just built an AI you're not allowed to use",
+  "alt_hook": "Google's new AI finds software flaws, and only vetted partners get it",
+  "first_comment": "",
+  "alt_text": "Photo related to cybersecurity with a black headline band reading: Google built an AI you can't use.",
+  "sources": [
+    "https://stockanalysis.com/news/google-gemini-titanium-cybersecurity-model/",
+    "https://itdaily.com/news/software/google-gemini-titanium-cybersecurity-model/",
+    "https://www.datacamp.com/blog/gemini-titanium"
+  ]
+}

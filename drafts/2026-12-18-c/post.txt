@@ -1,0 +1,11 @@
+Google will pay $1 billion over Gemini for kids
+
+The FTC proposed a record $1 billion settlement with Google. Its claim: Gemini was available to children under 13 without proper safeguards or clear notice to parents. The FTC says it's the largest ever under the COPPA rule.
+
+Under the proposed order, parents and schools get a way to switch kids to Search without Gemini chat. Google didn't admit the allegations, and a judge still has to approve the deal.
+
+My take, from banking tech: "on by default" is a design decision with a price tag. Whenever I automate something touching sensitive data, I ask what happens if nobody changes the setting.
+
+Should AI features be off by default for everyone?
+
+#AI #Privacy #Google #Gemini #Tech

@@ -1,0 +1,11 @@
+Google just built an AI you're not allowed to use
+
+Google DeepMind launched Gemini Titanium on Dec 16. It's a cybersecurity model that finds software flaws, tests whether they can be exploited, and writes fixes.
+
+You can't sign up. Access goes only to vetted partners (critical infrastructure operators, allied governments, approved security teams) through a new tier called Fairwind Beacon. API pricing is $6 per million input tokens.
+
+My take, from banking tech: this is the first time I've seen a lab ship a strong model and say "not for everyone" on purpose. If AI can find bugs this fast, patching speed becomes the real bottleneck. Old, undocumented code is where I'd worry first.
+
+Should the most capable security AI stay gated, or be open to everyone?
+
+#AI #Cybersecurity #Google #Gemini #Tech

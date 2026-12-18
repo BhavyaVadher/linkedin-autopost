@@ -1,0 +1,11 @@
+Replit just bought the open-source AI coding agent Cline
+
+Replit announced on Dec 16 that it acquired Cline, its largest acquisition so far. The price wasn't disclosed, though The Information reported an all-stock deal near Cline's $110M valuation.
+
+Cline stays open source under Apache 2.0. But its hosted credits and ClinePass end on Jan 15, 2027, so users need another provider or their own API key.
+
+My take, from banking tech: the lesson is to keep your tools swappable. The agent harness around a model matters as much as the model, and I'd never hardwire a workflow to one vendor.
+
+Which coding agent do you use daily, and would you switch?
+
+#AI #OpenSource #Developers #CodingAgents #Tech

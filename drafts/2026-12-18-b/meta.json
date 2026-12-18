@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Replit buys open-source coding agent Cline, its largest acquisition (Dec 16, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "laptop code editor",
+      "programmer laptop",
+      "computer code"
+    ],
+    "lines": [
+      [
+        [
+          "REPLIT JUST BOUGHT",
+          "w"
+        ]
+      ],
+      [
+        [
+          "THE AI CODING AGENT",
+          "y"
+        ]
+      ],
+      [
+        [
+          "EVERYONE USES",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Coding-agent consolidation is a hot topic among developers, and the shutdown date gives it urgency.",
+  "hook": "Replit just bought the open-source AI coding agent Cline",
+  "alt_hook": "A coding agent changed hands, and one hosted service has an end date",
+  "first_comment": "",
+  "alt_text": "Photo of a laptop showing code with a black headline band about Replit buying Cline.",
+  "sources": [
+    "https://thedefiant.io/frontier/ai/replit-buys-cline-the-open-source-ai-coding-agent",
+    "https://futurumgroup.com/insights/replit-acquires-cline-to-close-the-enterprise-deployment-gap/",
+    "https://startupfortune.com/replit-buys-cline-the-open-source-coding-agent-in-a-stock-deal-near-110m/"
+  ],
+  "backup": true
+}

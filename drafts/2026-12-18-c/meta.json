@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Google agrees to record $1B FTC settlement over Gemini for children (proposed, Dec 16-17, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "Google headquarters sign",
+      "smartphone app",
+      "child tablet"
+    ],
+    "lines": [
+      [
+        [
+          "GOOGLE WILL PAY",
+          "w"
+        ]
+      ],
+      [
+        [
+          "$1 BILLION",
+          "y"
+        ]
+      ],
+      [
+        [
+          "OVER GEMINI FOR KIDS",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "A record $1B fine tied to AI defaults is a big number with real lessons for anyone shipping AI features.",
+  "hook": "Google will pay $1 billion over Gemini for kids",
+  "alt_hook": "The largest children's privacy settlement ever involves an AI chatbot",
+  "first_comment": "",
+  "alt_text": "Photo of a tablet with a black headline band reading: Google will pay $1 billion over Gemini for kids.",
+  "sources": [
+    "https://deadline.com/2026/12/google-record-ftc-settlement-childrens-privacy-gemini-1237252514/",
+    "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+    "https://natlawreview.com/article/privacy-tip-520-google-pay-1b-alleged-violations-coppa"
+  ],
+  "backup": true
+}
