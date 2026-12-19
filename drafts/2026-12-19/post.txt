@@ -1,0 +1,11 @@
+Anthropic will pay $100M to test its AI's biology ideas
+
+Anthropic launched Claude Conjectures on Dec 17. It's an open catalog of 270 biology ideas Claude came up with, each backed by evidence but not yet proven in a lab.
+
+Alongside it, Anthropic is offering up to $100M in grants so scientists can test them. Results must be shared, even the "it didn't work" ones. Anthropic says four ideas already show early support, and some academics are sceptical.
+
+My take, from banking tech: the interesting part isn't the AI idea machine. It's the honesty rule. Publishing null results is how you find out what's real. I'd love to see that habit in more data projects.
+
+Would you trust an AI-generated hypothesis enough to spend lab time on it?
+
+#AI #Anthropic #Claude #Biology #Tech

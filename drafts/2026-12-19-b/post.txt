@@ -1,0 +1,11 @@
+Mistral drops two open-weight models built with Nvidia
+
+Mistral previewed Mistral 5 Flash and Mistral 5 Nano on Dec 17. Both are mixture-of-experts models with a 1M-token context window, and the weights are on Hugging Face.
+
+Flash is about 422B parameters (roughly 24B active). Nano is about 95B and fits on a single Nvidia H100. They were pretrained jointly with Nvidia, a first for Mistral. These are previews, so final specs may change.
+
+My take, from banking tech: a model you can run on one GPU, on your own servers, is what regulated industries actually need. Data stays inside. That matters more to me than a leaderboard point.
+
+Would your team run an open-weight model in-house?
+
+#AI #Mistral #Nvidia #OpenSource #LLM

@@ -1,0 +1,11 @@
+Mira Murati's startup lets you try its real-time AI
+
+Thinking Machines opened a limited US preview of Inkling Interaction on Dec 18. It's a model that handles voice, video and screen sharing live, instead of waiting for you to finish typing.
+
+The free web demo is for US users 18 and up. Sessions are capped at 15 a day, six minutes each. The developer API stays with design partners and a waitlist for now. The company says wider access is coming in the coming months.
+
+My take, from banking tech: live voice and screen help could change how people get support while they work. But I'd want independent tests first. Launch demos are always the best-case run.
+
+Would you let an AI watch your screen while you work?
+
+#AI #ThinkingMachines #VoiceAI #Tech #Innovation

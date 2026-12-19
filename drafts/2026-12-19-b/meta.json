@@ -1,0 +1,46 @@
+{
+  "topic": "Daily tech update: Mistral previews open-weight Mistral 5 Flash and Nano, pretrained jointly with Nvidia (Dec 17, 2026)",
+  "image_type": "headline",
+  "backup": true,
+  "headline": {
+    "photo_queries": [
+      "Nvidia H100 GPU",
+      "Nvidia GPU",
+      "data center servers"
+    ],
+    "lines": [
+      [
+        [
+          "MISTRAL JUST DROPPED",
+          "w"
+        ]
+      ],
+      [
+        [
+          "OPEN MODELS",
+          "y"
+        ],
+        [
+          " BUILT",
+          "w"
+        ]
+      ],
+      [
+        [
+          "WITH NVIDIA",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "A new open-weight model family that one GPU can run is a practical story tech people will debate.",
+  "hook": "Mistral drops two open-weight models built with Nvidia",
+  "alt_hook": "Mistral's new Nano model fits on a single Nvidia H100",
+  "first_comment": "",
+  "alt_text": "Photo of a GPU or server hardware with a black headline band reading: Mistral just dropped open models built with Nvidia.",
+  "sources": [
+    "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+    "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+    "https://www.technology.org/2026/12/18/mistral-5-nano-flash-open-weight-preview-nvidia-nemotron/"
+  ]
+}

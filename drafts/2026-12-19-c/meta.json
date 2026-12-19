@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Thinking Machines opens limited US preview of real-time Inkling Interaction model (Dec 18, 2026)",
+  "image_type": "headline",
+  "backup": true,
+  "headline": {
+    "photo_queries": [
+      "video call laptop",
+      "voice assistant microphone",
+      "laptop screen sharing"
+    ],
+    "lines": [
+      [
+        [
+          "MIRA MURATI'S AI",
+          "w"
+        ]
+      ],
+      [
+        [
+          "TALKS AND WATCHES",
+          "y"
+        ]
+      ],
+      [
+        [
+          "IN REAL TIME",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "A high-profile startup shipping a live voice-and-video AI you can actually try today draws curiosity.",
+  "hook": "Mira Murati's startup lets you try its real-time AI",
+  "alt_hook": "This AI doesn't wait for you to finish talking",
+  "first_comment": "",
+  "alt_text": "Photo of a laptop video call with a black headline band reading: Mira Murati's AI talks and watches in real time.",
+  "sources": [
+    "https://thinkingmachines.ai/news/inkling-interaction/",
+    "https://dataconomy.com/2026/12/18/thinking-machines-opens-limited-preview-of-real-time-ai/",
+    "https://testingcatalog.com/thinking-machines-opens-inkling-interaction-playground"
+  ]
+}

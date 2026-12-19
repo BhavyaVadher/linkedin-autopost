@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Anthropic launches Claude Conjectures, 270 AI-generated biology ideas plus up to $100M in grants to test them (Dec 17, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "laboratory pipette",
+      "scientist laboratory",
+      "DNA sequencing"
+    ],
+    "lines": [
+      [
+        [
+          "ANTHROPIC WILL PAY",
+          "w"
+        ]
+      ],
+      [
+        [
+          "$100M TO TEST",
+          "y"
+        ]
+      ],
+      [
+        [
+          "ITS AI'S BIOLOGY IDEAS",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "AI generating scientific hypotheses with real money behind testing them is a big, debate-worthy 'wait, what?' story.",
+  "hook": "Anthropic will pay $100M to test its AI's biology ideas",
+  "alt_hook": "Claude came up with 270 biology ideas. Now scientists can get paid to test them",
+  "first_comment": "",
+  "alt_text": "Photo of a science laboratory with a black headline band reading: Anthropic will pay $100M to test its AI's biology ideas.",
+  "sources": [
+    "https://www.anthropic.com/conjectures",
+    "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+    "https://qz.com/anthropic-ai-biology-catalog-grants-conjectures-121826",
+    "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants"
+  ]
+}
