@@ -1,0 +1,13 @@
+Google's new Gemini does the same work with 40% fewer tokens
+
+Google launched Gemini Helium on Dec 18, replacing Gemini Hydrogen (launched in November) as its fast, everyday model.
+
+Google says at its default setting Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens. It also says coding tasks cost 20-30% less. Price is unchanged: $1.50 per million input tokens and $7.50 per million output.
+
+It's in the Gemini app, AI Studio and the API. These numbers are Google's own tests, so treat them as claims until people measure it.
+
+My take, from banking tech: price per answer is becoming the real benchmark. When you run something thousands of times a day, 40% fewer tokens is a budget line, not a footnote.
+
+Do you track AI cost per task, or just the monthly bill?
+
+#AI #Google #Gemini #LLM #Tech

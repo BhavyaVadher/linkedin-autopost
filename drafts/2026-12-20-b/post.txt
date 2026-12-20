@@ -1,0 +1,13 @@
+ChatGPT can now watch through your camera while you talk
+
+OpenAI launched GPT-Live-1.2 on Dec 18. ChatGPT Voice can now see live camera video and your phone screen, on iOS and Android.
+
+Plus, Pro, Business and Enterprise users get it. Free and Go users get a lighter version without video. The camera stays off until you turn it on, and it's in the API too.
+
+OpenAI is upfront about the limits: live video can miss quick movements, misread small text, or say you finished a step you skipped.
+
+My take, from banking tech: that last one is the lesson. An assistant that confidently says "done" is only useful if something checks the work. I trust automated tests more than a friendly voice.
+
+Would you let an AI watch your screen while you work?
+
+#AI #OpenAI #ChatGPT #Tech #Automation

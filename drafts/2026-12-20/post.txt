@@ -1,0 +1,11 @@
+Meta's new 30B AI model runs on one consumer GPU
+
+Meta released Muse Glimmer 1.5 on Dec 18. It's a 30-billion-parameter model with open weights under the Apache 2.0 license, built for coding and agent work.
+
+Meta says it handles a 1M-token context, accepts video input, and runs locally on a Mac or a single consumer GPU. It's on Hugging Face now, with quantized versions too. Independent scores put it at the top of open models under 40B, though Meta's own charts and Artificial Analysis don't match exactly.
+
+My take, from banking tech: this is the part I watch. A capable model you can run on your own hardware means sensitive data never has to leave the building. That changes what's possible for regulated teams.
+
+Would you run an AI model locally for work if it was good enough?
+
+#AI #OpenSource #Meta #LLM #Tech

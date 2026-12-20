@@ -1,0 +1,47 @@
+{
+  "topic": "Daily tech update: Google launches Gemini Helium, matching Hydrogen's top score with 40%+ fewer output tokens at the same price (Dec 18, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "Google data center",
+      "data center servers",
+      "server room"
+    ],
+    "lines": [
+      [
+        [
+          "GOOGLE'S NEW GEMINI",
+          "w"
+        ]
+      ],
+      [
+        [
+          "USES 40% FEWER",
+          "y"
+        ],
+        [
+          " TOKENS",
+          "w"
+        ]
+      ],
+      [
+        [
+          "AT THE SAME PRICE",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "The AI race shifting to cost per answer is a practical story builders will react to.",
+  "hook": "Google's new Gemini does the same work with 40% fewer tokens",
+  "alt_hook": "Google just made its fast Gemini cheaper to run without changing the price",
+  "first_comment": "",
+  "alt_text": "Photo of rows of servers in a data center with a black headline band reading: Google's new Gemini uses 40% fewer tokens at the same price.",
+  "sources": [
+    "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+    "https://www.constellationr.com/insights/news/google-launches-gemini-helium-steps-ai-model-cadence",
+    "https://artificialanalysis.ai/models/gemini-helium",
+    "https://x.com/Google/status/2133965782585377042"
+  ],
+  "backup": true
+}

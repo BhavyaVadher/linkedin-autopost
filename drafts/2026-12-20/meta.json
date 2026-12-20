@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Meta releases Muse Glimmer 1.5, a 30B open-weight model under Apache 2.0 that runs on one consumer GPU (Dec 18, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "graphics card GPU",
+      "computer graphics card",
+      "computer hardware"
+    ],
+    "lines": [
+      [
+        [
+          "META'S NEW 30B AI",
+          "w"
+        ]
+      ],
+      [
+        [
+          "RUNS ON ONE GPU",
+          "y"
+        ]
+      ],
+      [
+        [
+          "AND IT'S APACHE 2.0",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "An open model that fits on one consumer GPU is a big, shareable 'wait, what?' for developers.",
+  "hook": "Meta's new 30B AI model runs on one consumer GPU",
+  "alt_hook": "Meta just open-sourced a 30B model you can run at home",
+  "first_comment": "",
+  "alt_text": "Photo of a computer graphics card with a black headline band reading: Meta's new 30B AI runs on one GPU and it's Apache 2.0.",
+  "sources": [
+    "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+    "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+    "https://startupfortune.com/meta-releases-muse-glimmer-15-a-30b-open-weight-model-that-fits-on-one-gpu/"
+  ]
+}

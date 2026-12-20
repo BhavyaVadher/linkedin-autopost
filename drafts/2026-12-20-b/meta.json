@@ -1,0 +1,46 @@
+{
+  "topic": "Daily tech update: OpenAI launches GPT-Live-1.2, adding live camera video and screen sharing to ChatGPT Voice (Dec 18, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "smartphone camera",
+      "smartphone",
+      "mobile phone"
+    ],
+    "lines": [
+      [
+        [
+          "CHATGPT CAN NOW",
+          "w"
+        ]
+      ],
+      [
+        [
+          "WATCH LIVE",
+          "y"
+        ],
+        [
+          " THROUGH",
+          "w"
+        ]
+      ],
+      [
+        [
+          "YOUR PHONE CAMERA",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Live video in a mainstream assistant is a relatable, debate-worthy upgrade, and the honest limits add a useful angle.",
+  "hook": "ChatGPT can now watch through your camera while you talk",
+  "alt_hook": "ChatGPT Voice can see your screen now. It also admits it sometimes says you finished steps you skipped",
+  "first_comment": "",
+  "alt_text": "Photo of a smartphone with a black headline band reading: ChatGPT can now watch live through your phone camera.",
+  "sources": [
+    "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing",
+    "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html",
+    "https://www.online-tech-tips.com/openai-introduces-gpt-live-1-2-live-video-screen-sharing-chatgpt-voice/"
+  ],
+  "backup": true
+}
