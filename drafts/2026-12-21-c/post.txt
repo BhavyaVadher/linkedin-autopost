@@ -1,0 +1,11 @@
+Microsoft moves its post-quantum deadline up to the end of 2027
+
+Microsoft announced on Dec 18 that its products and services will be protected against quantum attacks on encryption by the end of 2027, instead of 2029. In June it had already moved the date from 2033 to 2029.
+
+The trigger: the NSA told vendors to speed up after AI labs disclosed discoveries that could threaten existing systems. A detailed roadmap is due in late January.
+
+My take, from banking tech: encryption is buried in legacy systems nobody has looked at in years. The hard part isn't the new algorithm, it's finding every place the old one is used. Start with an inventory.
+
+Have you mapped where encryption lives in your stack?
+
+#AI #Cybersecurity #PostQuantum #Microsoft #TechNews

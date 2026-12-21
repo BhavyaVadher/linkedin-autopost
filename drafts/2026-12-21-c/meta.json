@@ -1,0 +1,19 @@
+{
+  "topic": "Daily tech update: Microsoft moves post-quantum cryptography target to end of 2027 after NSA warning tied to AI-lab discoveries (Dec 18, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": ["padlock", "lock security", "computer chip"],
+    "lines": [[["MICROSOFT MOVES UP","w"]], [["QUANTUM-SAFE DEADLINE","y"]], [["TO END OF 2027","w"]]]
+  },
+  "backup": true,
+  "why": "A security deadline pulled forward two years because of AI is a surprising, practical story for builders.",
+  "hook": "Microsoft moves its post-quantum deadline up to the end of 2027",
+  "alt_hook": "AI just made encryption deadlines a lot shorter",
+  "first_comment": "",
+  "alt_text": "Photo of a padlock with a black headline band reading: Microsoft moves up quantum-safe deadline to end of 2027.",
+  "sources": [
+    "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+    "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/",
+    "https://interestingengineering.com/ai-robotics/microsoft-post-quantum-cryptography-deadline"
+  ]
+}

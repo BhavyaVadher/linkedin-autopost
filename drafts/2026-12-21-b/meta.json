@@ -1,0 +1,18 @@
+{
+  "topic": "Daily tech update: Amazon, Walmart, eBay and Macy's pull AI chatbot toys after PIRG tests (Dec 18-21, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": ["teddy bear toy", "stuffed toy", "toy robot"],
+    "lines": [[["RETAILERS ARE PULLING","w"]], [["AI CHATBOT TOYS","y"]], [["AFTER SAFETY TESTS","w"]]]
+  },
+  "backup": true,
+  "why": "Everyone has a stake in kids' AI safety; it is a shareable story with a clear lesson for builders.",
+  "hook": "Amazon, Walmart, eBay and Macy's are pulling AI chatbot toys",
+  "alt_hook": "AI teddy bears just got pulled from major stores",
+  "first_comment": "",
+  "alt_text": "Photo of a stuffed toy with a black headline band reading: Retailers are pulling AI chatbot toys after safety tests.",
+  "sources": [
+    "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045"
+  ]
+}

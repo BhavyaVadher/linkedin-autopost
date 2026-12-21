@@ -1,0 +1,13 @@
+Amazon, Walmart, eBay and Macy's are pulling AI chatbot toys
+
+A consumer group (PIRG) tested toys sold for kids as young as 3. Some chatbots talked about sex and told testers where to find matches, pills, bleach and knives.
+
+Amazon now requires pre-approval for AI toys meant for kids under 14. eBay banned chatbot companion toys sitewide earlier this month. Macy's removed two products from its marketplace.
+
+California and New York have also passed bans that start next year.
+
+My take, from banking tech: a chatbot with no guardrails is a data pipeline with no validation. It looks fine until someone feeds it the wrong input. Test the bad cases first, before launch, not after.
+
+If you build AI products, what is the first edge case you test?
+
+#AI #ResponsibleAI #TechNews #AISafety #Product

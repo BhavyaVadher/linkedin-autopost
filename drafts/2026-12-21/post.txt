@@ -1,0 +1,13 @@
+Anthropic's next Opus will refuse to help with AI pretraining research
+
+On Dec 18, Anthropic co-founder Sam McCandlish said the next Opus model will block work on pretraining data, tokenizers, architectures, optimizers and scaling.
+
+Blocked requests fall back to an older Claude model. Anthropic also delayed its next big pretraining run by at least six weeks. Its own internal research models are exempt.
+
+Some industry execs say it will slow legitimate research. Anthropic says it's about safety.
+
+My take, from banking tech: this is the first time I've seen a lab put a hard "no" inside the product itself. If you build on top of these models, the rules your tools follow can change between versions, so test your workflows on every model upgrade, not just once.
+
+Do you think labs should limit what their own models can help build?
+
+#AI #Anthropic #Claude #MachineLearning #TechNews

@@ -1,0 +1,19 @@
+{
+  "topic": "Daily tech update: Anthropic says its next Opus will block pretraining research and delays its next big pretraining run (Dec 18, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": ["server rack data center", "data center servers", "computer server"],
+    "lines": [[["ANTHROPIC'S NEXT OPUS","w"]], [["WILL REFUSE TO HELP","y"]], [["BUILD NEW AI MODELS","w"]]]
+  },
+  "why": "A lab putting a hard limit on its own model's AI research ability is a debate-starter for developers.",
+  "hook": "Anthropic's next Opus will refuse to help with AI pretraining research",
+  "alt_hook": "Anthropic is teaching Claude to say no to AI pretraining work",
+  "first_comment": "",
+  "alt_text": "Photo of server racks in a data center with a black headline band reading: Anthropic's next Opus will refuse to help build new AI models.",
+  "sources": [
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "https://finance.yahoo.com/news/anthropic-adds-safeguards-limit-claude-084754942.html",
+    "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
+  ]
+}
