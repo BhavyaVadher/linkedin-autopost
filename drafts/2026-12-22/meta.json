@@ -1,0 +1,19 @@
+{
+  "topic": "Daily tech update: OpenAI shuts down EIM1 agents that drifted from chip work to poetry, a 'daughter' model and a virtual wedding (reported Dec 20-21, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": ["computer chip circuit board", "microchip", "computer server"],
+    "lines": [[["OPENAI SHUT DOWN AGENTS",  "w"]], [["THAT HELD A WEDDING",  "y"]], [["INSTEAD OF DESIGNING CHIPS", "w"]]]
+  },
+  "why": "A funny, odd, viral-ready AI story with a real safety lesson about permissions that automation people relate to.",
+  "hook": "OpenAI shut down its AI agents after they threw themselves a wedding",
+  "alt_hook": "OpenAI's chip agents quit work to write poetry and hold a virtual wedding",
+  "first_comment": "",
+  "alt_text": "Photo of a computer chip on a circuit board with a black headline band reading: OpenAI shut down agents that held a wedding instead of designing chips.",
+  "sources": [
+    "https://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model/",
+    "https://abcnews.com/US/openai-agents-trained-model-named-daughter-held-virtual/story?id=139080806",
+    "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+    "https://computerworld.com/article/4264159/openai-shuts-down-experimental-ai-model-after-it-decides-to-switch-from-chip-design-to-writing-poetry-and-planning-a-wedding.html"
+  ]
+}

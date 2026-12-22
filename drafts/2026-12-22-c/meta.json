@@ -1,0 +1,19 @@
+{
+  "backup": true,
+  "topic": "Daily tech update: Adobe launches tools for brands to sell to personal AI shopping agents (Dec 16, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": ["online shopping laptop", "shopping cart", "e-commerce warehouse"],
+    "lines": [[["WEBSITES ARE NOW", "w"]], [["SELLING TO AI AGENTS", "y"]], [["ADOBE BUILT THE TOOLS", "w"]]]
+  },
+  "why": "Shows a real shift (software shoppers) and ties it to data quality, which data and automation people care about.",
+  "hook": "Adobe is building tools for websites to sell to AI shopping agents",
+  "alt_hook": "Your next customer might be an AI agent",
+  "first_comment": "",
+  "alt_text": "Photo of a person shopping online on a laptop with a black headline band reading: Websites are now selling to AI agents. Adobe built the tools.",
+  "sources": [
+    "https://finance.yahoo.com/technology/ai/articles/adobe-launches-ai-agent-help-140148998.html",
+    "https://techfinitive.com/adobe-launches-tools-to-help-retailers-sell-through-ai-agents",
+    "https://www.digitaleconomymag.com/2026/12/adobe-introduces-tools-to-help-brands-adapt-to-ai-led-online-shopping/"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "backup": true,
+  "topic": "Daily tech update: Robinhood launches agentic trading in Muse, ChatGPT and Grok Bot (Dec 17, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": ["stock market trading screen", "stock exchange", "smartphone app"],
+    "lines": [[["ROBINHOOD LETS CHATGPT", "w"]], [["AND GROK PLACE TRADES", "y"]], [["FOR YOUR MONEY", "w"]]]
+  },
+  "why": "AI agents moving real money is a hot topic, and the approval-step angle invites strong opinions in the comments.",
+  "hook": "Robinhood now lets ChatGPT and Grok place trades for you",
+  "alt_hook": "Would you let ChatGPT place your stock trades?",
+  "first_comment": "",
+  "alt_text": "Photo of a stock trading screen with a black headline band reading: Robinhood lets ChatGPT and Grok place trades for your money.",
+  "sources": [
+    "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/",
+    "https://thepaypers.com/fintech/news/robinhood-launches-agentic-trading-in-muse-chatgpt-and-grok-bot",
+    "https://financefeeds.com/robinhood-connects-chatgpt-muse-and-grok-to-trading-as-ai-accounts-pass-250000/"
+  ]
+}

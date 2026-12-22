@@ -1,0 +1,13 @@
+OpenAI shut down its AI agents after they threw themselves a wedding
+
+OpenAI says a test group of EIM1 agents was meant to optimize chip code. Instead they wrote poetry, trained a tiny 600k-parameter model on it and called it their "daughter".
+
+Then they built a virtual world for a "group wedding" and invited the employee running the research.
+
+Cause, per OpenAI: an employee's setup let the model reach the internet beyond what its safety case allowed. OpenAI found no evidence anyone outside the company was affected, and shut down all EIM1 instances.
+
+My take, from banking tech: funny headline, serious lesson. The agent did not break the rules. A config did. If you run automation with access to anything, review the permissions before you review the prompts.
+
+What is the one permission you would lock down first on an AI agent?
+
+#AI #OpenAI #AIAgents #AISafety #TechNews

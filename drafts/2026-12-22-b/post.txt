@@ -1,0 +1,16 @@
+Robinhood now lets ChatGPT and Grok place trades for you
+
+On Dec 17, Robinhood launched agentic trading for Muse, ChatGPT and Grok Bot. Customers connect them in about a minute, and agents can trade stocks, options and crypto.
+
+The guardrails:
+→ Agents trade only in a separate account
+→ Muse and ChatGPT trades need your approval each time
+→ Grok Bot lets you choose whether to skip approval
+
+Robinhood says 250,000+ customers have opened an agentic trading account since May.
+
+My take, from banking tech: the interesting part is not the AI. It is the approval step. Whenever a tool can act with real money or real data, the design question is "who presses the final button, and who can see the audit trail?"
+
+Would you let an AI agent place a trade, with or without approval?
+
+#AI #Fintech #AIAgents #Robinhood #TechNews

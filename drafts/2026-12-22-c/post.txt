@@ -1,0 +1,14 @@
+Adobe is building tools for websites to sell to AI shopping agents
+
+On Dec 16, Adobe announced new tools for brands as shoppers start sending AI agents to buy for them.
+
+→ Adobe Commerce Business Agent spots shopping agents, can offer tailored pricing and lets brands control transactions
+→ Personal Agent Optimization shows how agents find and use a site, and where they get stuck
+
+Adobe expects e-commerce agent traffic to double every two to three weeks, after LLM traffic on Cyber Monday rose 91%. Those are Adobe's own numbers.
+
+My take, from banking tech: we spent years designing pages for humans, and now software reads them first. Clean, structured data suddenly matters more than a pretty layout. Boring data quality might be the new SEO.
+
+Do you design anything for AI agents yet, or only for people?
+
+#AI #AIAgents #Ecommerce #Adobe #TechNews
