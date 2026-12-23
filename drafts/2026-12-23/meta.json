@@ -1,0 +1,41 @@
+{
+  "topic": "Daily tech update: JFrog finds thousands of fake coding-agent skills on skills.sh pushing a Windows infostealer (Dec 21, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "laptop source code",
+      "computer programmer",
+      "laptop keyboard"
+    ],
+    "lines": [
+      [
+        [
+          "THOUSANDS OF FAKE",
+          "w"
+        ]
+      ],
+      [
+        [
+          "AI AGENT SKILLS",
+          "y"
+        ]
+      ],
+      [
+        [
+          "PUSH MALWARE",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Security story every dev using coding agents can act on today, with a clear practical lesson.",
+  "hook": "Fake \"top rated\" AI agent skills are spreading a Windows password stealer",
+  "alt_hook": "Fake coding-agent skills just infected thousands of dev machines",
+  "first_comment": "Photo credit will be added by the Action. Source: JFrog Security Research LeaderboardCoup report.",
+  "alt_text": "Photo of a laptop with source code and a black headline band reading: Thousands of fake AI agent skills push malware.",
+  "sources": [
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "https://aisecuritywire.com/news-brief/jfrog-leaderboardcoup-skills-sh-fake-agent-skills-windows-infostealer-2026/",
+    "https://daily.dev/posts/jfrog-finds-thousands-of-malicious-agent-skills-on-skills-sh-pushing-a-windows-infostealer-644lzwsbo"
+  ]
+}

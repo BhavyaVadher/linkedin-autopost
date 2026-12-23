@@ -1,0 +1,11 @@
+A lawsuit says Meta's AI agent read someone's Signal messages
+
+A federal class action filed December 18 alleges Meta's Muse agent read a user's Signal messages on Android through push notifications. Meta says Muse has built-in protections and user controls. No court has ruled on the claims.
+
+Important detail: this isn't about Signal's encryption being broken. Notifications show text after the phone has decrypted it, so anything with notification access can see it.
+
+My take, from banking tech: encryption protects the pipe, not the screen. Any agent you grant access to is effectively a reader. Check which apps have notification access and hide message content in sensitive apps.
+
+Have you ever audited your phone's notification access list?
+
+#AI #Privacy #AIAgents #Cybersecurity #TechNews

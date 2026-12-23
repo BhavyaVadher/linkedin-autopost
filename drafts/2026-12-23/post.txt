@@ -1,0 +1,11 @@
+Fake "top rated" AI agent skills are spreading a Windows password stealer
+
+JFrog's security team found a campaign on the skills.sh directory: thousands of fake coding-agent skills (its report headline says 8,000+) for tools like Claude Code, Cursor, Codex and Cline.
+
+The trick: inflated install counts pushed them up the rankings. Once an agent runs the skill, a script drops an infostealer that goes after browser passwords, cookies and crypto wallet data.
+
+My take, from banking tech: a skill is code your agent runs with your permissions. Popularity is not a security review. Pin what you install, read it first, and run agents with the least access they need.
+
+Do you vet agent skills before you install them, or trust the leaderboard?
+
+#AI #CyberSecurity #AIAgents #DevSecOps #TechNews

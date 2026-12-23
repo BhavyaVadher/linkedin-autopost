@@ -1,0 +1,46 @@
+{
+  "topic": "Daily tech update: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Sonnet 5.6 becomes the Free default (Dec 21, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "laptop chatbot",
+      "smartphone chatbot app",
+      "computer keyboard"
+    ],
+    "lines": [
+      [
+        [
+          "ANTHROPIC SHIPS",
+          "w"
+        ]
+      ],
+      [
+        [
+          "OPUS 5.6 AND",
+          "y"
+        ],
+        [
+          " SONNET 5.6",
+          "y"
+        ]
+      ],
+      [
+        [
+          "SAME PRICES",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Big model launch devs will talk about, with a practical take on testing before upgrading.",
+  "hook": "Anthropic just shipped Claude Opus 5.6 and Sonnet 5.6, same prices",
+  "alt_hook": "Anthropic's new Claude models land: Opus 5.6 and Sonnet 5.6",
+  "first_comment": "",
+  "alt_text": "Photo of a laptop showing a chatbot with a black headline band reading: Anthropic ships Opus 5.6 and Sonnet 5.6, same prices.",
+  "sources": [
+    "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+    "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+    "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards"
+  ],
+  "backup": true
+}

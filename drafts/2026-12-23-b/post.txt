@@ -1,0 +1,11 @@
+Anthropic just shipped Claude Opus 5.6 and Sonnet 5.6, same prices
+
+Both models launched December 21. Opus 5.6 is pitched at better vision, stronger front-end work and reading dense charts and documents. Sonnet 5.6 is now the default model on the Free plan, and prices are unchanged.
+
+They're on the Claude Platform, AWS, Google Cloud and Microsoft Foundry too. Reports say Opus 5.6 was held back until its biology safeguards met a higher bar.
+
+My take, from banking tech: same price, better model is the easy upgrade. But re-run your own test set before you swap. A model that wins on a benchmark can still change the output of a workflow that must stay byte-identical.
+
+What's the first thing you'll test on the new models?
+
+#AI #Claude #Anthropic #LLM #TechNews
