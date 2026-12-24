@@ -1,0 +1,41 @@
+{
+  "topic": "Daily tech update: Anthropic says its Claude-driven OSS Scanner sent 85,077 reports to 594 open-source projects; 21,337 patched as of Dec 15 (reported Dec 22-23, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "source code monitor",
+      "computer programmer",
+      "laptop keyboard"
+    ],
+    "lines": [
+      [
+        [
+          "AI SCANNER SENT",
+          "w"
+        ]
+      ],
+      [
+        [
+          "85,077 BUG REPORTS",
+          "y"
+        ]
+      ],
+      [
+        [
+          "21,337 ALREADY FIXED",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Big concrete numbers from an AI security programme, with an honest caveat and a question every dev can answer.",
+  "hook": "Claude-powered scanner sent 85,077 bug reports to open-source projects. 21,337 are fixed.",
+  "alt_hook": "AI found 85,000 possible bugs in open source. Humans fixed a quarter.",
+  "first_comment": "Source: Anthropic's OSS Scanner research post (figures as of Dec 15, 2026), also covered by Cybersecurity News and Crypto Briefing. Photo credit will be added by the Action.",
+  "alt_text": "Photo of source code on a monitor with a black headline band reading: AI scanner sent 85,077 bug reports, 21,337 already fixed.",
+  "sources": [
+    "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
+    "https://cryptobriefing.com/anthropic-oss-scanner-patches-open-source-vulnerabilities/",
+    "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches"
+  ]
+}

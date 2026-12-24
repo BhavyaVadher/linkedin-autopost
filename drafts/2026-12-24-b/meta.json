@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: SAP enters exclusive talks to acquire Paris AI planning startup Pigment, reportedly for about $3B (Dec 22, 2026)",
+  "backup": true,
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "SAP office",
+      "business spreadsheet",
+      "office laptop"
+    ],
+    "lines": [
+      [
+        [
+          "SAP IN TALKS TO BUY",
+          "w"
+        ]
+      ],
+      [
+        [
+          "AI STARTUP PIGMENT",
+          "y"
+        ]
+      ],
+      [
+        [
+          "REPORTEDLY FOR $3B",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Big-deal story with a clear 'reported' caveat and an easy relatable question.",
+  "hook": "SAP is in exclusive talks to buy AI planning startup Pigment",
+  "alt_hook": "SAP wants an AI startup that was worth $2.3B two months ago",
+  "first_comment": "Sources: SAP/Pigment announcement and CNBC report of the price (unconfirmed by either company). Photo credit will be added by the Action.",
+  "alt_text": "Photo of an office with a black headline band reading: SAP in talks to buy AI startup Pigment, reportedly for $3B.",
+  "sources": [
+    "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
+    "https://www.trendingtopics.eu/sap-pigment-3-billion-dollars/",
+    "https://aiweekly.co/alerts/sap-enters-3b-exclusive-talks-for-ai-planner-pigment"
+  ]
+}

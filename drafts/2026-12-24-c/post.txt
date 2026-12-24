@@ -1,0 +1,13 @@
+Moonshot just shipped a small AI model with a 1 million token context window
+
+Kimi K3.2 Flash is Moonshot AI's first small, speed-focused model. It takes image and video input and is live in the Kimi apps and Kimi Code.
+
+Reported pricing is $0.30 per million input tokens and $1.20 per million output tokens. API access and open weights are promised in the coming weeks, so not available yet.
+
+Moonshot says its bigger K3.1 Pro is still stronger on hard tasks.
+
+My take, from banking tech: cheap, fast models are what make bulk document work practical. The question is always accuracy on your own data.
+
+Would you trust a small model for high-volume document work?
+
+#AI #LLM #Moonshot #MachineLearning #TechNews

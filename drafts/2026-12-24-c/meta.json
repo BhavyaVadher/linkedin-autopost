@@ -1,0 +1,46 @@
+{
+  "topic": "Daily tech update: Moonshot AI launches Kimi K3.2 Flash, a small fast multimodal model with 1M-token context (Dec 21-22, 2026)",
+  "backup": true,
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "computer server rack",
+      "data center servers",
+      "circuit board"
+    ],
+    "lines": [
+      [
+        [
+          "MOONSHOT'S NEW",
+          "w"
+        ]
+      ],
+      [
+        [
+          "SMALL AI MODEL",
+          "y"
+        ],
+        [
+          " READS",
+          "w"
+        ]
+      ],
+      [
+        [
+          "1 MILLION TOKENS",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Cheap long-context model story with real specs and a practical question about trusting small models.",
+  "hook": "Moonshot just shipped a small AI model with a 1 million token context window",
+  "alt_hook": "A small, cheap AI model now reads 1 million tokens",
+  "first_comment": "Sources: SiliconANGLE, PYMNTS and Unite.AI coverage of the Kimi K3.2 Flash launch. Photo credit will be added by the Action.",
+  "alt_text": "Photo of server hardware with a black headline band reading: Moonshot's new small AI model reads 1 million tokens.",
+  "sources": [
+    "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+    "https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/",
+    "https://www.unite.ai/moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads/"
+  ]
+}

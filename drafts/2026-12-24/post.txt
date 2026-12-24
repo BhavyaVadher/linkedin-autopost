@@ -1,0 +1,13 @@
+Claude-powered scanner sent 85,077 bug reports to open-source projects. 21,337 are fixed.
+
+Anthropic says its OSS Scanner has reported to 594 enrolled projects since October 8. As of Dec 15, maintainers had patched 21,337 of those reports, about 25%.
+
+For the high and critical ones, 4,378 of 12,253 were patched (36%).
+
+My take, from banking tech: finding bugs is now the cheap part. Reviewing and shipping the fix is the bottleneck, and that is where the humans are.
+
+Also worth remembering: these are reports, not independently verified vulnerabilities.
+
+If an AI tool opened 100 issues on your repo tomorrow, how would you triage them?
+
+#AI #OpenSource #CyberSecurity #SoftwareEngineering #TechNews
