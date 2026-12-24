@@ -31,11 +31,12 @@
   "why": "Big concrete numbers from an AI security programme, with an honest caveat and a question every dev can answer.",
   "hook": "Claude-powered scanner sent 85,077 bug reports to open-source projects. 21,337 are fixed.",
   "alt_hook": "AI found 85,000 possible bugs in open source. Humans fixed a quarter.",
-  "first_comment": "Source: Anthropic's OSS Scanner research post (figures as of Dec 15, 2026), also covered by Cybersecurity News and Crypto Briefing. Photo credit will be added by the Action.",
+  "first_comment": "Source: Anthropic's OSS Scanner research post (figures as of Dec 15, 2026), also covered by Cybersecurity News and Crypto Briefing. Photo credit will be added by the Action. Photo: Ken Lund (CC BY-SA 2.0) https://www.flickr.com/photos/75683070@N00/14496972922",
   "alt_text": "Photo of source code on a monitor with a black headline band reading: AI scanner sent 85,077 bug reports, 21,337 already fixed.",
   "sources": [
     "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
     "https://cryptobriefing.com/anthropic-oss-scanner-patches-open-source-vulnerabilities/",
-    "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches"
+    "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches",
+    "Photo: Ken Lund (CC BY-SA 2.0) https://www.flickr.com/photos/75683070@N00/14496972922"
   ]
 }
