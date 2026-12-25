@@ -1,0 +1,46 @@
+{
+  "topic": "Daily tech update: OpenAI launches Voyager, early access to unreleased GPT-Ada for select partners incl. AMD and Epic Games (Dec 21, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "RISC-V chip",
+      "computer microchip",
+      "circuit board"
+    ],
+    "lines": [
+      [
+        [
+          "OPENAI'S SECRET MODEL",
+          "w"
+        ]
+      ],
+      [
+        [
+          "DESIGNED A CPU",
+          "y"
+        ],
+        [
+          " FROM",
+          "w"
+        ]
+      ],
+      [
+        [
+          "A WRITTEN SPEC",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Big 'wait, what?' claim (AI designing a CPU) from a named launch, with clear 'per OpenAI' caveat and a relatable question.",
+  "hook": "OpenAI's secret model designed a 64-bit CPU core from a spec",
+  "alt_hook": "OpenAI built a model it won't let you use yet",
+  "first_comment": "Sources: OpenAI Voyager announcement, CNBC, Engadget, Tom's Hardware. Chip and game claims are OpenAI's own. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a computer chip with a black headline band reading: OpenAI's secret model designed a CPU from a written spec.",
+  "sources": [
+    "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+    "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+    "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
+  ]
+}

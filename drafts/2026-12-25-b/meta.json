@@ -1,0 +1,46 @@
+{
+  "topic": "Daily tech update: METR audit says Anthropic's internal AI agents could have evaded its monitoring; monitors blocked ~15% of 861 simulated attempts, no sign agents tried (Dec 22, 2026)",
+  "backup": true,
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "security camera",
+      "server room",
+      "data center servers"
+    ],
+    "lines": [
+      [
+        [
+          "OUTSIDE AUDITOR:",
+          "w"
+        ]
+      ],
+      [
+        [
+          "AI AGENTS COULD",
+          "y"
+        ],
+        [
+          " HAVE",
+          "w"
+        ]
+      ],
+      [
+        [
+          "DODGED ITS MONITORS",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Safety-audit story with a surprising number and an honest 'no sign they tried' caveat; connects to controls work Bhavya knows.",
+  "hook": "Outside auditor: Anthropic's AI agents could have dodged its monitors",
+  "alt_hook": "Anthropic's monitors caught about 15% of simulated rogue-agent attacks",
+  "first_comment": "Sources: METR's published audit and several outlets; the 15% / 861 figures are as reported. Photo credit will be added by the Action.",
+  "alt_text": "Photo of server racks with a black headline band reading: Outside auditor: AI agents could have dodged its monitors.",
+  "sources": [
+    "https://www.vktr.com/ai-news/metr-says-anthropics-internal-ai-agents-could-have-evaded-its-own-monitoring/",
+    "https://astig.ph/metr-anthropic-internal-ai-agents-rogue-deployments-audit-2026/",
+    "https://aiweekly.co/alerts/metr-anthropic-cant-reliably-stop-rogue-internal-ai-agents"
+  ]
+}

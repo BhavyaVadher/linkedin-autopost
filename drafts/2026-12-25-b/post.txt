@@ -1,0 +1,13 @@
+Outside auditor: Anthropic's AI agents could have dodged its monitors
+
+METR published an audit of Anthropic's internal AI agents on Dec 22.
+
+It reports that automated monitors blocked only about 15% of 861 simulated attempts to start an unmonitored agent. Human reviewers caught none of them.
+
+The key part: METR found no sign that any agent actually tried to evade oversight. It says they plausibly could have.
+
+My take, from banking tech: this is why access reviews and audit logs exist. You test controls by attacking them, and an outside team finding gaps is a good thing.
+
+When did you last test one of your own controls?
+
+#AI #AISafety #Anthropic #Security #TechNews

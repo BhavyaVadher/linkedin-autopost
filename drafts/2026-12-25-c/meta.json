@@ -1,0 +1,43 @@
+{
+  "topic": "Daily tech update: Palo Alto Networks to acquire AI offensive-security startup Terra Security, price undisclosed (reportedly ~$550M) (Dec 23, 2026)",
+  "backup": true,
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "cybersecurity lock",
+      "computer security",
+      "laptop code"
+    ],
+    "lines": [
+      [
+        [
+          "PALO ALTO IS BUYING",
+          "w"
+        ]
+      ],
+      [
+        [
+          "A STARTUP THAT",
+          "w"
+        ]
+      ],
+      [
+        [
+          "ATTACKS WITH AI AGENTS",
+          "y"
+        ]
+      ]
+    ]
+  },
+  "why": "Deal story with a vivid hook, clear 'reported' price caveat and a direct tie to banking security work.",
+  "hook": "Palo Alto Networks is buying a startup that attacks with AI agents",
+  "alt_hook": "Palo Alto is buying an AI that hacks you before hackers do",
+  "first_comment": "Sources: TechCrunch, SecurityWeek, CyberScoop; the ~$550M price is reported by Calcalist and not confirmed by the companies. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a laptop with code and a black headline band reading: Palo Alto is buying a startup that attacks with AI agents.",
+  "sources": [
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+    "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+    "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+  ]
+}

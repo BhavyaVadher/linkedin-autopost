@@ -1,0 +1,13 @@
+Palo Alto Networks is buying a startup that attacks with AI agents
+
+Palo Alto announced on Dec 23 that it will acquire Terra Security, an Israeli startup founded in 2024.
+
+Terra runs swarms of AI agents that probe apps, cloud and identity systems, then flag which weaknesses are actually exploitable. It has a kill switch and audit records.
+
+Price: not disclosed. Calcalist reports about $550 million. Closing is expected in Palo Alto's fiscal Q3 2027.
+
+My take, from banking tech: attackers are using AI to chain small gaps, so defenders will test the same way. Fixing the exploitable ones first beats a 500-row findings list.
+
+Would you trust an AI agent to attack your own systems?
+
+#AI #CyberSecurity #PaloAlto #Acquisitions #TechNews

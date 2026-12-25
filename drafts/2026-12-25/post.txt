@@ -1,0 +1,13 @@
+OpenAI's secret model designed a 64-bit CPU core from a spec
+
+OpenAI launched Voyager on Dec 21. It gives a few partners, including AMD, Epic Games and Shopify, early access to GPT-Ada, a model that is not public.
+
+Per OpenAI, GPT-Ada designed a 64-bit RISC-V core from a written spec. It booted Linux in simulation. Epic says it built "tens of thousands" of game assets for a demo.
+
+These are OpenAI's own claims. Pricing is unpublished, and there is no plan for a wide release.
+
+My take, from banking tech: the best models may now sit behind partner programs first. And generated work still needs checking. Byte-identical tests beat trust every time.
+
+If you got early access to a model like this, what would you hand it first?
+
+#AI #OpenAI #Chips #TechNews #Automation
