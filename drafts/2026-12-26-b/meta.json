@@ -1,0 +1,46 @@
+{
+  "topic": "Daily tech update: Meta launches Muse Network so personal AI agents coordinate plans with each other (Dec 21, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "smartphone messaging app",
+      "smartphone",
+      "mobile phone"
+    ],
+    "lines": [
+      [
+        [
+          "META'S AI AGENTS",
+          "w"
+        ]
+      ],
+      [
+        [
+          "NOW TALK",
+          "y"
+        ],
+        [
+          " TO YOUR",
+          "w"
+        ]
+      ],
+      [
+        [
+          "FRIENDS' AGENTS",
+          "y"
+        ]
+      ]
+    ]
+  },
+  "why": "Relatable 'my AI talks to your AI' hook with a privacy angle and a direct question.",
+  "hook": "Meta's AI agents can now plan your weekend with your friends' agents",
+  "alt_hook": "Your AI agent can now text your friend's AI agent",
+  "first_comment": "Sources: TechCrunch, SiliconANGLE, Android Authority. Privacy details are Meta's own description. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a smartphone with a black headline band reading: Meta's AI agents now talk to your friends' agents.",
+  "sources": [
+    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+    "https://www.androidauthority.com/meta-muse-network-3748978/"
+  ],
+  "backup": true
+}

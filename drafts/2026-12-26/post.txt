@@ -1,0 +1,13 @@
+Toronto's Cohere just merged with a German AI company
+
+Cohere announced on Dec 23 that its merger with Germany's Aleph Alpha is complete, after the required regulatory approvals.
+
+The combined company keeps the Cohere name. It has headquarters in Toronto and Berlin, with Aleph Alpha's Heidelberg site as a research hub. Aidan Gomez stays CEO, and the team is now over 1,000 people. Deal terms were not disclosed.
+
+The pitch is "sovereign AI": governments and big enterprises that want capable models while keeping control of their data and tech.
+
+My take, from banking tech: in regulated industries, where the model runs and who controls it often matters as much as how smart it is. Expect more of this.
+
+Would your organization pick a sovereign AI vendor over a big-cloud model if the price was close?
+
+#AI #Cohere #SovereignAI #Canada #TechNews

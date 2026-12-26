@@ -1,0 +1,45 @@
+{
+  "topic": "Daily tech update: Cohere completes merger with Germany's Aleph Alpha, dual HQs Toronto and Berlin (Dec 23, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "Toronto skyline",
+      "Berlin skyline",
+      "data center servers"
+    ],
+    "lines": [
+      [
+        [
+          "TORONTO'S COHERE",
+          "w"
+        ]
+      ],
+      [
+        [
+          "MERGED WITH",
+          "w"
+        ],
+        [
+          " A GERMAN",
+          "y"
+        ]
+      ],
+      [
+        [
+          "AI COMPANY",
+          "y"
+        ]
+      ]
+    ]
+  },
+  "why": "Canadian AI story with a clear, relatable question for enterprise and banking readers.",
+  "hook": "Toronto's Cohere just merged with a German AI company",
+  "alt_hook": "Canada's Cohere now has a Berlin headquarters",
+  "first_comment": "Sources: Global News (Canadian Press), ITPro, Euronext. Terms were not disclosed. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a city skyline with a black headline band reading: Toronto's Cohere merged with a German AI company.",
+  "sources": [
+    "https://globalnews.ca/news/12205113/cohere-merger-german-ai-company",
+    "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
+    "https://live.euronext.com/en/financial-news/cohere-aleph-alpha-combine-target-enterprise-ai-market"
+  ]
+}

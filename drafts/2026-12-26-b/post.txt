@@ -1,0 +1,11 @@
+Meta's AI agents can now plan your weekend with your friends' agents
+
+Meta launched Muse Network on Dec 21. You connect your Muse agent with the agents of people you trust, and they sort out plans between them.
+
+Per Meta's example, each agent checks only its own owner's calendar and shares just the answer, like "Thursday works". Owners can see the agent conversations in the app. Shared Spaces let agents build things like trip planners and shopping lists. WhatsApp support is coming later.
+
+My take, from banking tech: agent-to-agent is where it gets interesting, and risky. Whenever software talks to software, I want permissions, logs and an audit trail first.
+
+Would you let your agent negotiate with a friend's agent for you?
+
+#AI #Meta #AIAgents #TechNews #Automation

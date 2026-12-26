@@ -1,0 +1,11 @@
+Google's new voice AI can listen, watch and talk at the same time
+
+Google launched Gemini Live Duplex 1 on Dec 16. It's described as Google's first full-duplex model: it takes in audio and video while it's speaking, so it can handle interruptions more like a person.
+
+It's developer-only for now, through Google AI Studio and the Live Interactions API. Google says it ranked first on the Artificial Analysis Speech-to-Speech Index. That's Google's claim. A sibling model, Gemini Live 1, is headed for the consumer Gemini app.
+
+My take, from banking tech: voice agents get useful when they stop waiting for their turn. They also need guardrails before they touch anything sensitive.
+
+Where would a voice AI that never makes you wait actually help you?
+
+#AI #Gemini #VoiceAI #Google #TechNews

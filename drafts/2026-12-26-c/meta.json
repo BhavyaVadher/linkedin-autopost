@@ -1,0 +1,41 @@
+{
+  "topic": "Daily tech update: Google launches Gemini Live Duplex 1, its first full-duplex voice model, for developers (Dec 16, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "studio microphone",
+      "headphones",
+      "smart speaker"
+    ],
+    "lines": [
+      [
+        [
+          "GOOGLE'S VOICE AI",
+          "w"
+        ]
+      ],
+      [
+        [
+          "LISTENS, WATCHES",
+          "y"
+        ]
+      ],
+      [
+        [
+          "AND TALKS AT ONCE",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Clear product capability with an honest 'Google's claim' caveat and a practical question.",
+  "hook": "Google's new voice AI can listen, watch and talk at the same time",
+  "alt_hook": "Google built a voice AI that doesn't wait its turn",
+  "first_comment": "Sources: 9to5Google, The New Stack. Ranking is Google's own claim. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a microphone with a black headline band reading: Google's voice AI listens, watches and talks at once.",
+  "sources": [
+    "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+    "https://thenewstack.io/gemini-live-duplex-voice/"
+  ],
+  "backup": true
+}
