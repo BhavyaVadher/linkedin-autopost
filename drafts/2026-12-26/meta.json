@@ -35,11 +35,12 @@
   "why": "Canadian AI story with a clear, relatable question for enterprise and banking readers.",
   "hook": "Toronto's Cohere just merged with a German AI company",
   "alt_hook": "Canada's Cohere now has a Berlin headquarters",
-  "first_comment": "Sources: Global News (Canadian Press), ITPro, Euronext. Terms were not disclosed. Photo credit will be added by the Action.",
+  "first_comment": "Sources: Global News (Canadian Press), ITPro, Euronext. Terms were not disclosed. Photo credit will be added by the Action. Photo: Wladyslaw (talk) (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Skyline_bei_Nacht.jpg",
   "alt_text": "Photo of a city skyline with a black headline band reading: Toronto's Cohere merged with a German AI company.",
   "sources": [
     "https://globalnews.ca/news/12205113/cohere-merger-german-ai-company",
     "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
-    "https://live.euronext.com/en/financial-news/cohere-aleph-alpha-combine-target-enterprise-ai-market"
+    "https://live.euronext.com/en/financial-news/cohere-aleph-alpha-combine-target-enterprise-ai-market",
+    "Photo: Wladyslaw (talk) (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Skyline_bei_Nacht.jpg"
   ]
 }
