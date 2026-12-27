@@ -1,0 +1,12 @@
+{
+  "topic": "Daily tech update: Nvidia and SpaceX unveil Kyber Galaxy, a space-ready Vera Rubin NVL72 rack for orbital AI compute",
+  "image_type": "headline",
+  "backup": true,
+  "headline": {"photo_queries": ["Nvidia GPU", "Falcon 9 launch", "data center servers"], "lines": [[["NVIDIA AND SPACEX","w"]], [["WANT AI SERVERS","y"]], [["RUNNING IN ORBIT","y"]]]},
+  "why": "Space plus AI chips is a high wait-what story with a fun question about trust.",
+  "hook": "Nvidia and SpaceX want AI servers running in orbit",
+  "alt_hook": "Nvidia's newest AI rack is built for space",
+  "first_comment": "Sources: Nvidia newsroom, Space.com, The Next Web. No launch date or independent performance data has been shared. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a rocket or GPU hardware with a black headline band reading: Nvidia and SpaceX want AI servers running in orbit.",
+  "sources": ["https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex", "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites", "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit"]
+}

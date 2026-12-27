@@ -1,0 +1,12 @@
+{
+  "topic": "Daily tech update: SK Hynix board approves up to $10B commitment to an external AI and semiconductor fund for 2027 (Dec 23, 2026)",
+  "image_type": "headline",
+  "backup": true,
+  "headline": {"photo_queries": ["SK Hynix memory chip", "memory chip", "semiconductor wafer"], "lines": [[["SK HYNIX IS PUTTING","w"]], [["$10 BILLION","y"], [" INTO","w"]], [["AI CHIP BETS","y"]]]},
+  "why": "Big-number AI chip story with a practical hardware angle for builders.",
+  "hook": "SK Hynix is putting $10 billion into AI chip bets",
+  "alt_hook": "The AI memory chip boom just got a $10B fund",
+  "first_comment": "Sources: CNBC and Reuters-based coverage. $10B is described as a cap and the plan could change. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a memory chip with a black headline band reading: SK Hynix is putting $10 billion into AI chip bets.",
+  "sources": ["https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html", "https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735", "https://finance.yahoo.com/technology/ai/articles/sk-hynix-invest-10-billion-002820602.html"]
+}

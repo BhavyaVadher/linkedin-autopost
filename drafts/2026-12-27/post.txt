@@ -1,0 +1,13 @@
+OpenAI built an AI model you can't just sign up for
+
+OpenAI launched Voyager on Dec 21, a program that gives select companies and researchers access to AI that isn't broadly available.
+
+The first model is GPT-Ada, an unreleased frontier model. It's invitation-only, through OpenAI and its cloud partners. AMD, Epic Games, Shopify and others tested it first. Pricing wasn't shared.
+
+My take, from banking tech: the best models may now arrive for a small group first, and the rest of us get them later. Access is becoming part of the product.
+
+For builders, that means keeping your work portable. Don't tie your pipeline to one model, because the "best" one might not be open to you yet.
+
+Would you rather have a safer, slower rollout or open access the day a model is ready?
+
+#AI #OpenAI #GPTAda #TechNews #Automation

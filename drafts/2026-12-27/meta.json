@@ -1,0 +1,11 @@
+{
+  "topic": "Daily tech update: OpenAI launches Voyager, invitation-only access to unreleased frontier model GPT-Ada (Dec 21, 2026)",
+  "image_type": "headline",
+  "headline": {"photo_queries": ["OpenAI headquarters", "artificial intelligence server", "data center servers"], "lines": [[["OPENAI BUILT AN AI","w"]], [["YOU CAN'T JUST","y"]], [["SIGN UP FOR","y"]]]},
+  "why": "Access to frontier AI becoming gated is a talked-about shift, with a clear question for builders.",
+  "hook": "OpenAI built an AI model you can't just sign up for",
+  "alt_hook": "OpenAI's newest model is invitation-only",
+  "first_comment": "Sources: CNBC, TechCrunch (Dec 21, 2026). Pricing was not disclosed. Photo credit will be added by the Action.",
+  "alt_text": "Photo related to AI infrastructure with a black headline band reading: OpenAI built an AI you can't just sign up for.",
+  "sources": ["https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html", "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/", "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"]
+}

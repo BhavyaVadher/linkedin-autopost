@@ -1,0 +1,13 @@
+Nvidia and SpaceX want AI servers running in orbit
+
+Nvidia announced Kyber Galaxy, a space-hardened version of its Vera Rubin NVL72 rack, co-designed with SpaceX.
+
+The rack links 72 Rubin GPUs and 36 Vera CPUs. Nvidia says it keeps the same compute density at one-third of the size. Cooling uses liquid loops and deployable radiators that dump heat into space.
+
+SpaceX says it will build the system into its Starmind spacecraft. No launch date has been shared.
+
+My take, from banking tech: I think about data centres as power and cooling problems. Moving them to orbit is wild, but it shows how hard AI compute is pushing those limits.
+
+Would you trust sensitive workloads on servers in orbit?
+
+#AI #Nvidia #SpaceX #DataCenters #TechNews
