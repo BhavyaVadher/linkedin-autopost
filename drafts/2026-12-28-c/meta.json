@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Vercel opens AI Gateway Auto Routing in public beta, picking models by request difficulty and cost (Dec 26, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "server rack",
+      "data center servers",
+      "computer network cables"
+    ],
+    "lines": [
+      [
+        [
+          "VERCEL'S AI GATEWAY",
+          "w"
+        ]
+      ],
+      [
+        [
+          "NOW PICKS THE MODEL",
+          "y"
+        ]
+      ],
+      [
+        [
+          "FOR YOU",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "A practical builder-focused launch about AI cost control that invites a clear yes/no debate.",
+  "hook": "Vercel's AI Gateway can now pick the AI model for you",
+  "alt_hook": "Would you let a router choose your AI model?",
+  "first_comment": "Source: Vercel changelog (Dec 26, 2026), as summarised by several outlets; I could not open Vercel's page directly from this session. Photo credit will be added by the Action.",
+  "alt_text": "Photo of server hardware with a black headline band reading: Vercel's AI Gateway now picks the model for you.",
+  "backup": true,
+  "sources": [
+    "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "https://aiweekly.co/alerts/vercel-opens-ai-gateway-auto-routing-public-beta-with-four-tiers",
+    "https://latest.md/vercel/32885"
+  ]
+}

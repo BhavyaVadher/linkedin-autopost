@@ -1,0 +1,11 @@
+Vercel's AI Gateway can now pick the AI model for you
+
+Vercel opened Auto Routing in public beta on Dec 26. A small decision model rates each request as Light, Standard, Advanced or Frontier. It never answers, it only rates.
+
+The gateway then picks a model in that tier, weighing capability and estimated cost. Long chats stay on one model while the cache is warm. Vercel says there is no routing surcharge. Bring-your-own-key isn't supported yet, and tiers may change during the beta.
+
+My take, from banking tech: most tasks don't need the biggest model. Routing by difficulty is how AI bills stay sane. But I'd want to log which model answered, especially for anything audited.
+
+Would you let a router choose your model?
+
+#AI #Vercel #LLM #Automation #TechNews

@@ -1,0 +1,41 @@
+{
+  "topic": "Daily tech update: SK hynix starts early mass production of 32GB eight-layer HBM4E AI memory (Dec 27, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "HBM memory chip",
+      "SK hynix memory",
+      "computer memory chip"
+    ],
+    "lines": [
+      [
+        [
+          "AI'S NEXT MEMORY CHIP",
+          "w"
+        ]
+      ],
+      [
+        [
+          "IS ALREADY",
+          "y"
+        ]
+      ],
+      [
+        [
+          "IN PRODUCTION",
+          "y"
+        ]
+      ]
+    ]
+  },
+  "why": "AI hardware news with concrete specs and a clear debate question about bottlenecks.",
+  "hook": "SK hynix just started mass-producing the next AI memory chip, early",
+  "alt_hook": "AI's next memory chip is already in mass production",
+  "first_comment": "Sources: The Korea Herald and The Korea Times (Dec 27, 2026). Photo credit will be added by the Action.",
+  "alt_text": "Photo of a memory chip with a black headline band reading: AI's next memory chip is already in production.",
+  "backup": true,
+  "sources": [
+    "https://www.koreaherald.com/article/10980844",
+    "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+  ]
+}

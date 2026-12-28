@@ -1,0 +1,40 @@
+{
+  "topic": "Daily tech update: Google DeepMind adds cryptography safeguards to Gemini Carbon and Neon so they won't help break widely used encryption (Dec 27, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "Google DeepMind logo",
+      "cryptography padlock",
+      "computer security lock"
+    ],
+    "lines": [
+      [
+        [
+          "GOOGLE TOLD GEMINI",
+          "w"
+        ]
+      ],
+      [
+        [
+          "TO STOP HELPING",
+          "y"
+        ]
+      ],
+      [
+        [
+          "BREAK ENCRYPTION",
+          "y"
+        ]
+      ]
+    ]
+  },
+  "why": "A big-name AI guardrail tied to encryption and AI cyber-risk draws strong opinions from builders and security people.",
+  "hook": "Google just told Gemini to stop helping break encryption",
+  "alt_hook": "Gemini will now refuse to help crack widely used encryption",
+  "first_comment": "Sources: TechCrunch and SiliconANGLE (Dec 27, 2026). Google's own post was not directly reachable from this session. Photo credit will be added by the Action.",
+  "alt_text": "Photo related to encryption and security with a black headline band reading: Google told Gemini to stop helping break encryption.",
+  "sources": [
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/"
+  ]
+}

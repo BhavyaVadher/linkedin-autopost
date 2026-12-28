@@ -1,0 +1,13 @@
+Google just told Gemini to stop helping break encryption
+
+Google DeepMind began rolling out new safeguards on its Gemini models Carbon and Neon on Dec 27. They block help with breaking widely used cryptography.
+
+Still allowed: moving code to post-quantum crypto, using crypto libraries, and learning cryptanalysis from textbooks. Google says it expects the rules to hit "a limited number of very specific requests" and admits some refusals may be unnecessary.
+
+My take, from banking tech: encryption sits under almost everything we build. Guardrails like this are good news, but expect a few false refusals when you ask AI about security code.
+
+Worth planning for: keep a human reviewer on anything crypto-related.
+
+Would you trust an AI assistant more or less if it refuses some security questions?
+
+#AI #Gemini #Cybersecurity #Encryption #TechNews

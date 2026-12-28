@@ -1,0 +1,11 @@
+SK hynix just started mass-producing the next AI memory chip, early
+
+SK hynix said on Dec 27 that it began mass production of HBM4E, its next generation of high-bandwidth memory for AI chips. It came ahead of the original schedule.
+
+The first version stacks eight layers for 32GB. Reports say it runs at 16+ Gbps per pin with over 20% better power efficiency than HBM4. A 12-layer, 48GB version has no announced production date.
+
+My take, from banking tech: we talk a lot about models, but memory is often the bottleneck. Cheaper, faster memory eventually shows up as cheaper, faster AI tools for everyone.
+
+Do you think memory or compute is the bigger AI bottleneck right now?
+
+#AI #Semiconductors #HBM #TechNews #Hardware
