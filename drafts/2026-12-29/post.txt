@@ -1,0 +1,13 @@
+Microsoft says AI agents wrote most of the new Windows 11 Photos app
+
+Microsoft's Jeff Teper says AI agents wrote most of the front end of the rebuilt Photos Gallery.
+The prototype hit 1,021 commits in five weeks. It now ships on hundreds of millions of Windows 11 PCs.
+The catch: the agents kept reintroducing bugs that had already been fixed. Engineers added automated checks and reusable instructions to stop it.
+
+My take, from banking tech: this is the part that matters. I migrate legacy scripts and prove the output is identical with automated tests. The tests, not the model, are what let you ship it.
+
+Writing code is getting cheap. Proving it works is the real job now.
+
+Are you letting agents write production code yet? What guardrails do you use?
+
+#AI #Windows11 #SoftwareEngineering #Automation #Testing

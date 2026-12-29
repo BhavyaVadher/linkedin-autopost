@@ -1,0 +1,42 @@
+{
+  "backup": true,
+  "topic": "Daily tech update: Anthropic rolls out saved logins in beta so Claude can sign in to websites during browser tasks (US Pro/Max/Ultra, reported Dec 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "login screen password",
+      "padlock keyboard",
+      "computer security lock"
+    ],
+    "lines": [
+      [
+        [
+          "CLAUDE CAN NOW",
+          "w"
+        ]
+      ],
+      [
+        [
+          "LOG IN TO WEBSITES",
+          "y"
+        ]
+      ],
+      [
+        [
+          "AS YOU",
+          "y"
+        ]
+      ]
+    ]
+  },
+  "why": "Agents holding your passwords is a hot, relatable security question that invites strong opinions.",
+  "hook": "Claude can now log in to websites for you",
+  "alt_hook": "Would you let an AI agent sign in as you?",
+  "first_comment": "Sources: reports from Tech Times UK, MLQ and others (Dec 2026); Anthropic's own help page was not reachable from this session, and outlets differ on the exact announcement date (Dec 18 vs 22). Photo credit will be added by the Action.",
+  "alt_text": "Photo of a padlock or login screen with a black headline band reading: Claude can now log in to websites as you.",
+  "sources": [
+    "https://www.techtimes.co.uk/anthropic-claude-saved-logins-browser-tasks-1811474",
+    "https://mlq.ai/news/claude-can-now-save-site-passwords-and-sign-in-for-you-in-a-us-beta/",
+    "https://wpnews.pro/news/claude-can-now-save-your-website-logins-and-sign-in-for-you"
+  ]
+}

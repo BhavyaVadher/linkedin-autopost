@@ -1,0 +1,12 @@
+Claude can now log in to websites for you
+
+Anthropic is rolling out a beta of saved logins for Claude Pro, Max and Ultra users in the US.
+Claude can sign in to sites during browser tasks.
+By default you approve each sign-in with your passkey. "Always allow" skips the prompt.
+Reported limits: many banks and single sign-on providers can't be saved, and saved passwords expire after 90 days.
+
+My take, from banking tech: handing an agent your keys is a real security decision. I'd start with "ask every time" and only on low-risk sites.
+
+Would you let an AI agent log in as you?
+
+#AI #Claude #CyberSecurity #Automation #Tech

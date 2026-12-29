@@ -1,0 +1,41 @@
+{
+  "backup": true,
+  "topic": "Daily tech update: Jensen Huang says Nvidia will be a frontier AI model company, with Nemotron 4 aiming near the language frontier (No Priors, released Dec 22, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "Nvidia GPU",
+      "Nvidia graphics card",
+      "data center servers"
+    ],
+    "lines": [
+      [
+        [
+          "NVIDIA WANTS TO BE",
+          "w"
+        ]
+      ],
+      [
+        [
+          "A FRONTIER",
+          "y"
+        ]
+      ],
+      [
+        [
+          "AI MODEL COMPANY",
+          "y"
+        ]
+      ]
+    ]
+  },
+  "why": "The chip giant moving into its customers' territory is a big, debate-worthy shift for tech people.",
+  "hook": "Nvidia says it will be a frontier AI model company",
+  "alt_hook": "The company that sells the AI shovels now wants to dig too",
+  "first_comment": "Sources: Tom's Hardware and TechSpot, from Huang's No Priors interview (released Dec 22, 2026). The hardware-rental claim was left out because only one outlet reported it. Photo credit will be added by the Action.",
+  "alt_text": "Photo of Nvidia hardware or servers with a black headline band reading: Nvidia wants to be a frontier AI model company.",
+  "sources": [
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+    "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html"
+  ]
+}

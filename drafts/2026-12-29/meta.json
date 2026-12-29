@@ -1,0 +1,41 @@
+{
+  "topic": "Daily tech update: Microsoft says AI agents wrote most of the Windows 11 Photos Gallery front end; 1,021 prototype commits in 5 weeks (Dec 23-27, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "Windows 11 Photos app",
+      "Windows 11 laptop",
+      "laptop screen code"
+    ],
+    "lines": [
+      [
+        [
+          "AI AGENTS WROTE",
+          "w"
+        ]
+      ],
+      [
+        [
+          "MOST OF WINDOWS 11",
+          "y"
+        ]
+      ],
+      [
+        [
+          "PHOTOS APP",
+          "y"
+        ]
+      ]
+    ]
+  },
+  "why": "A big-name, relatable claim (it runs on hundreds of millions of PCs) with an honest twist about bugs that developers will debate.",
+  "hook": "Microsoft says AI agents wrote most of the new Windows 11 Photos app",
+  "alt_hook": "Hundreds of millions of Windows PCs now run AI-written code",
+  "first_comment": "Sources: Microsoft's Command Line blog, Digital Trends and Windows Latest (Dec 23-27, 2026). The 1,021 commits refer to the prototype, per Microsoft. Photo credit will be added by the Action.",
+  "alt_text": "Photo related to Windows 11 or a laptop, with a black headline band reading: AI agents wrote most of Windows 11 Photos app.",
+  "sources": [
+    "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
+    "https://www.digitaltrends.com/computing/microsoft-ai-agents-coding-onedrive-sharepoint-windows-11/",
+    "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/"
+  ]
+}

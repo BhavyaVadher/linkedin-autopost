@@ -1,0 +1,12 @@
+Nvidia says it will be a frontier AI model company
+
+Jensen Huang told the No Priors podcast that Nvidia will build frontier AI models, not just the chips they run on.
+He says Nvidia already leads outside language, with open models for robots (GR00T), driving (Alpamayo), physical AI (Cosmos) and biology (BioNeMo).
+Language is the gap. He expects Nemotron 4 to get "very close to the frontier."
+Partners like Mistral and Perplexity would fine-tune the base models.
+
+My take: the company selling the shovels is now also digging. For anyone building on open models, more strong free options is good news.
+
+Who do you think wins the open model race?
+
+#AI #Nvidia #OpenSource #MachineLearning #Tech
