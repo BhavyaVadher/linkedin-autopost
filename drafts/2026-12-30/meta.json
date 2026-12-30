@@ -2,18 +2,42 @@
   "topic": "Daily tech update: Anthropic apologizes for a hidden device-check test in Claude Desktop (Dec 15-27), turns it off, removes code and deletes data (Dec 29, 2026)",
   "image_type": "headline",
   "headline": {
-    "photo_queries": ["laptop desktop app", "laptop screen", "computer security"],
-    "lines": [[["ANTHROPIC APOLOGIZES","w"]], [["FOR A HIDDEN CHECK","y"]], [["IN CLAUDE DESKTOP","y"]]]
+    "photo_queries": [
+      "laptop desktop app",
+      "laptop screen",
+      "computer security"
+    ],
+    "lines": [
+      [
+        [
+          "ANTHROPIC APOLOGIZES",
+          "w"
+        ]
+      ],
+      [
+        [
+          "FOR A HIDDEN CHECK",
+          "y"
+        ]
+      ],
+      [
+        [
+          "IN CLAUDE DESKTOP",
+          "y"
+        ]
+      ]
+    ]
   },
   "why": "Everyone who uses AI desktop apps cares about what they collect, and the story has a clear apology plus an open debate.",
   "hook": "Anthropic says it ran a hidden device check inside Claude Desktop",
   "alt_hook": "A hidden test in Claude Desktop just got switched off for everyone",
-  "first_comment": "Sources: Digital Trends, CyberScoop, Gizmodo and The Decoder (Dec 29-30, 2026). Details such as the exact number of data points differ between outlets, so I left them out. Photo credit will be added by the Action.",
+  "first_comment": "Sources: Digital Trends, CyberScoop, Gizmodo and The Decoder (Dec 29-30, 2026). Details such as the exact number of data points differ between outlets, so I left them out. Photo credit will be added by the Action. Photo: craigdietrich (CC BY 2.0) https://www.flickr.com/photos/57385426@N02/8412959020",
   "alt_text": "Photo of a laptop or computer with a black headline band reading: Anthropic apologizes for a hidden check in Claude Desktop.",
   "sources": [
     "https://www.digitaltrends.com/computing/anthropic-pulls-the-plug-on-claudes-system-checks/",
     "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
     "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
-    "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+    "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+    "Photo: craigdietrich (CC BY 2.0) https://www.flickr.com/photos/57385426@N02/8412959020"
   ]
 }
