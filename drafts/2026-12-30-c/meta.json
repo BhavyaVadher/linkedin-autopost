@@ -1,0 +1,20 @@
+{
+  "topic": "Daily tech update: Mistral AI discloses intruder accessed Vibe sandboxes created Nov 3-4; customers told to rotate credentials (disclosed Dec 24-28, 2026)",
+  "image_type": "headline",
+  "backup": true,
+  "headline": {
+    "photo_queries": ["cybersecurity padlock", "computer security", "server room"],
+    "lines": [[["MISTRAL SAYS AN","w"]], [["INTRUDER GOT INTO","y"]], [["ITS VIBE SANDBOXES","y"]]]
+  },
+  "why": "Developers use AI coding tools every day, so a breach there with a practical lesson is highly relevant.",
+  "hook": "Mistral says an intruder got into its Vibe cloud sandboxes",
+  "alt_hook": "Rotate your keys: an AI coding tool just disclosed a breach",
+  "first_comment": "Sources: BleepingComputer, SecurityWeek, TechRadar and The Hacker News (Dec 2026). Mistral has not said how the attacker got in or how many customers were affected. Photo credit will be added by the Action.",
+  "alt_text": "Photo related to computer security with a black headline band reading: Mistral says an intruder got into its Vibe sandboxes.",
+  "sources": [
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes",
+    "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+  ]
+}

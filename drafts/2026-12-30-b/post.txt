@@ -1,0 +1,11 @@
+Oracle is reportedly borrowing $16B to buy OpenAI's own chips
+
+The Information reports Oracle is borrowing up to about $16B to buy chips OpenAI designed. Reuters carried the report but could not verify it.
+The reported twist: Broadcom would lend Oracle up to $15.7B, and Oracle could own the chips and lease them back to OpenAI.
+None of this is confirmed by the companies.
+
+My take, from banking tech: if true, this is just asset finance. The chips become a thing you can lend against, like equipment. AI hardware is turning into a balance-sheet story, not only a tech story.
+
+Who ends up holding the risk when chips age faster than the loans?
+
+#AI #OpenAI #Oracle #AIChips #Finance

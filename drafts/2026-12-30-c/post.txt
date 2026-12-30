@@ -1,0 +1,10 @@
+Mistral says an intruder got into its Vibe cloud sandboxes
+
+Mistral AI says an unidentified attacker accessed a limited number of Vibe sandboxes, the temporary workspaces behind its coding tools. Only ones created on Nov 3-4 and active during the attack were reachable.
+They may have held GitHub code, uploaded files and session history. Mistral says it can't confirm exactly what was copied. It contained the incident within hours and told users to rotate credentials.
+
+My take, from banking tech: treat every AI workspace like a shared desk. Don't paste secrets into it. Use short-lived tokens, so a leak expires on its own.
+
+Have you rotated any keys you used in an AI tool lately?
+
+#AI #CyberSecurity #DevSecOps #Mistral #SoftwareEngineering

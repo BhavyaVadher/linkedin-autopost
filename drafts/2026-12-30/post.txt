@@ -1,0 +1,11 @@
+Anthropic says it ran a hidden device check inside Claude Desktop
+
+Anthropic says a fraud-prevention test ran in Claude Desktop from Dec 15 to 27. It reached under 10% of Free, Pro, Max and Ultra desktop accounts.
+After the backlash, it apologized, turned the test off for everyone, removed the code and says it is deleting the collected data.
+Anthropic says it did not read chats or documents. Critics say the code went further than the test needed.
+
+My take, from banking tech: this is a lesson for anyone who ships software. Users forgive a bug. They don't forgive a surprise. If your code collects something, say so up front, in plain words, and log what it does.
+
+Do you check what the desktop apps on your work laptop actually collect?
+
+#AI #Privacy #Security #SoftwareEngineering #Claude
