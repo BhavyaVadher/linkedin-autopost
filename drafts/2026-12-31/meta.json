@@ -31,12 +31,13 @@
   "why": "First publicly known code theft from a leading AI lab, with a clear access-control lesson that fits Bhavya's identity and access background.",
   "hook": "Hackers just stole the code of two Google Gemini models",
   "alt_hook": "Google admits an attacker copied code from two Gemini 4 models",
-  "first_comment": "Sources: CNBC, Bloomberg, NBC News, NPR (Dec 29-30, 2026). Google has not said whether model weights were included. Photo credit will be added by the Action.",
+  "first_comment": "Sources: CNBC, Bloomberg, NBC News, NPR (Dec 29-30, 2026). Google has not said whether model weights were included. Photo credit will be added by the Action. Photo: Leonardo Rizzi (CC BY-SA 2.0) https://www.flickr.com/photos/29479498@N05/2759159448",
   "alt_text": "Photo of servers in a data center with a black headline band reading: Hacker stole code of two Google Gemini AI models.",
   "sources": [
     "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
     "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
     "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
-    "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+    "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+    "Photo: Leonardo Rizzi (CC BY-SA 2.0) https://www.flickr.com/photos/29479498@N05/2759159448"
   ]
 }
