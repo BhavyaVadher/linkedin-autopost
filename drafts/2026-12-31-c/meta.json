@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: AgiBot unveils NORA, a 1.74 m humanoid 'AI idol' concept with 103 degrees of freedom; commercial version expected 2027 (Dec 29, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "humanoid robot dance",
+      "humanoid robot",
+      "robot"
+    ],
+    "lines": [
+      [
+        [
+          "AGIBOT UNVEILS NORA",
+          "w"
+        ]
+      ],
+      [
+        [
+          "A HUMANOID THAT",
+          "w"
+        ]
+      ],
+      [
+        [
+          "SINGS AND DANCES",
+          "y"
+        ]
+      ]
+    ]
+  },
+  "why": "A visual, shareable robot story that people will react to.",
+  "hook": "AgiBot just unveiled a humanoid that sings, dances and changes outfits",
+  "alt_hook": "A humanoid robot idol is coming in 2027",
+  "first_comment": "Sources: TechNode, VnExpress and Gasgoo (Dec 29-30, 2026). Photo credit will be added by the Action.",
+  "alt_text": "Photo of a humanoid robot with a black headline band reading: AgiBot unveils NORA, a humanoid that sings and dances.",
+  "sources": [
+    "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+    "https://e.vnexpress.net/news/tech/tech-news/world-s-largest-humanoid-robot-maker-unveils-ai-idol-that-can-sing-dance-and-interact-with-fans-5161681.html",
+    "https://autonews.gasgoo.com/articles/news/agibot-unveils-hyper-realistic-humanoid-robot-nora-commercial-version-expected-in-2027-2138273635219386369"
+  ],
+  "backup": true
+}

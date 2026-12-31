@@ -1,0 +1,15 @@
+1X just shipped its first home humanoid robots
+
+1X says the first NEO deliveries went out in the Bay Area, two days ahead of its own deadline.
+
+The catch: they went to friends and family of the team. Developers come in 2027.
+
+The bigger change: 1X dropped its remote "Expert Mode". NEO now runs on an onboard world model instead of a human pilot. It costs $20,000, or $499 a month.
+
+My take: the real test of any automation is what happens when the human behind the curtain leaves. I've migrated manual scripts to automated ones and proved the output matched, byte for byte. A robot in a kitchen is that, with more risk.
+
+I'd watch how often it fails, not how often it demos well.
+
+Would you let a $20,000 home robot into your kitchen in version one?
+
+#AI #Robotics #Humanoid #Automation #TechNews

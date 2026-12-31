@@ -1,0 +1,15 @@
+Hackers just stole the code of two Google Gemini models
+
+Google says an attacker got into a cloud testing environment on Dec 24-25 and copied code from Gemini 4 Hydrogen and Carbon.
+
+How? A weakness tied to an employee credential.
+
+Google says it has blocked the access, sees no sign other models or customer data were touched, and is working with law enforcement. What it hasn't said: whether model weights were taken.
+
+My take from banking tech: this is the boring lesson again. The most advanced model in the world sat behind a credential. In my world we review who has access to what on a schedule, because stale or over-broad access is where things break.
+
+AI labs now hold crown jewels. Access reviews are not glamorous, but they are the lock on the door.
+
+Do you review access on your AI and test environments as often as production?
+
+#AI #CyberSecurity #Gemini #IdentityAccess #TechNews

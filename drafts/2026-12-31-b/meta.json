@@ -1,0 +1,46 @@
+{
+  "topic": "Daily tech update: 1X begins shipping NEO home humanoids to friends and family and drops teleoperation (year-end letter Dec 29, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "humanoid robot",
+      "home robot",
+      "industrial robot"
+    ],
+    "lines": [
+      [
+        [
+          "1X SHIPS ITS FIRST",
+          "w"
+        ]
+      ],
+      [
+        [
+          "HOME HUMANOID",
+          "y"
+        ]
+      ],
+      [
+        [
+          "ROBOTS",
+          "y"
+        ],
+        [
+          " TO HOMES",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "A humanoid robot actually reaching homes is a big talking point, with an automation angle.",
+  "hook": "1X just shipped its first home humanoid robots",
+  "alt_hook": "A $20,000 home humanoid just left the lab",
+  "first_comment": "Sources: Forbes, Humanoids Daily and others (Dec 29-30, 2026), based on 1X's year-end letter. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a humanoid robot with a black headline band reading: 1X ships its first home humanoid robots to homes.",
+  "sources": [
+    "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/",
+    "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
+    "https://mlq.ai/news/1x-starts-neo-humanoid-deliveries-to-staff-friends-and-family/"
+  ],
+  "backup": true
+}
