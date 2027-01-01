@@ -1,0 +1,15 @@
+Google reportedly plans to build as many AI chips as Nvidia in 2027
+
+Reuters reports, citing people familiar with the plans, that Google expects contract chipmakers to build roughly as many of its TPUs next year as they build for Nvidia.
+
+Meta has also reportedly agreed to lease most of Crux AI's 2027 TPU capacity. Crux is backed by Google and Blackstone.
+
+Neither company has confirmed the numbers, and it counts chips built, not compute power or revenue.
+
+My take, from banking tech: for years "AI hardware" meant one vendor. If a second supply line is real, the people who win are the teams who kept their code portable.
+
+It's the same lesson as migrating legacy scripts: don't tie your logic to one runtime.
+
+Are you building with a single AI chip vendor in mind, or keeping options open?
+
+#AI #Nvidia #Google #TPU #TechNews

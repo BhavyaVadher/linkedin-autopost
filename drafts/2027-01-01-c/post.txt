@@ -1,0 +1,13 @@
+Alibaba says its new AI can edit an image 100 times without ruining it
+
+Alibaba launched Qwen-Image-3.5, an image model built for long editing chains.
+
+Its claim: pixel-level consistency across more than 100 successive edits. It tied for #3 on the Image Edit Arena leaderboard with a score of 1,481. Weights are closed, and it's available through Alibaba Cloud Model Studio.
+
+One catch: the TNW write-up notes the 100-edit claim has no published measurements behind it yet.
+
+My take, from banking tech: "does it stay the same after many passes?" is the right test. I prove output is byte-identical with automated tests when I migrate scripts. Image models could use the same discipline.
+
+Would you trust an AI editor after 100 rounds?
+
+#AI #GenerativeAI #Alibaba #Qwen #TechNews

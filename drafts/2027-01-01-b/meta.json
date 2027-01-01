@@ -1,0 +1,41 @@
+{
+  "backup": true,
+  "topic": "Daily tech update: SK hynix to buy about $6.9B of ASML DUV scanners through 2028 (Dec 30, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "ASML lithography machine",
+      "semiconductor fab",
+      "computer memory chip"
+    ],
+    "lines": [
+      [
+        [
+          "SK HYNIX ORDERS",
+          "w"
+        ]
+      ],
+      [
+        [
+          "$6.9B OF ASML",
+          "y"
+        ]
+      ],
+      [
+        [
+          "CHIP MACHINES",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Big-number AI supply-chain story with a relatable bottleneck angle.",
+  "hook": "SK hynix just ordered $6.9B of chipmaking machines from ASML",
+  "alt_hook": "The AI memory boom now runs through ASML",
+  "first_comment": "Sources: The Star (Reuters), Yahoo Finance (Dec 30, 2026). Photo credit will be added by the Action.",
+  "alt_text": "Photo of semiconductor equipment with a black headline band: SK hynix orders $6.9B of ASML chip machines.",
+  "sources": [
+    "https://www.thestar.com.my/tech/tech-news/2026/12/30/south-korea039s-sk-hynix-to-acquire-duv-scanners-from-asml-for-69-billion",
+    "https://ca.finance.yahoo.com/news/sk-hynix-buy-6-9-091212439.html"
+  ]
+}

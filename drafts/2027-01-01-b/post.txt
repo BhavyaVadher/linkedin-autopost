@@ -1,0 +1,15 @@
+SK hynix just ordered $6.9B of chipmaking machines from ASML
+
+The AI memory boom is now a machine-ordering story.
+
+SK hynix says it will buy about $6.9 billion of ASML DUV scanners, paying as units arrive, with the last due by the end of 2028. It comes on top of a record EUV order the company disclosed in March.
+
+Why it matters: the AI chips everyone talks about are useless without memory, and memory needs factories first.
+
+My take, from banking tech: we watch the apps, but the real bottleneck sits years upstream. A deal paid through 2028 is a bet that demand stays high.
+
+Good reminder to check what your own project depends on, two layers down.
+
+What's the most surprising bottleneck you've seen in a tech project?
+
+#AI #Semiconductors #HBM #TechNews #Data

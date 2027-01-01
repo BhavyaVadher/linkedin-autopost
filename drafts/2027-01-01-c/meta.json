@@ -1,0 +1,41 @@
+{
+  "backup": true,
+  "topic": "Daily tech update: Alibaba launches Qwen-Image-3.5, claims consistency across 100+ edits (Dec 30, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "photo editing",
+      "digital camera",
+      "computer monitor"
+    ],
+    "lines": [
+      [
+        [
+          "ALIBABA AI CAN EDIT",
+          "w"
+        ]
+      ],
+      [
+        [
+          "AN IMAGE 100 TIMES",
+          "y"
+        ]
+      ],
+      [
+        [
+          "WITHOUT RUINING IT",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Visual, shareable AI launch with an honest skeptic angle.",
+  "hook": "Alibaba says its new AI can edit an image 100 times without ruining it",
+  "alt_hook": "Alibaba's Qwen-Image-3.5 targets long edit chains",
+  "first_comment": "Sources: The Next Web, AlternativeTo (Dec 2026). Claim not independently measured. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a monitor used for photo editing with a black headline band: Alibaba AI can edit an image 100 times without ruining it.",
+  "sources": [
+    "https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model",
+    "https://alternativeto.net/news/2026/12/alibaba-s-qwen-image-3-5-promises-pixel-level-stability-through-hundreds-of-edits/"
+  ]
+}
