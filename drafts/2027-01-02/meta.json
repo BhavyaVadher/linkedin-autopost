@@ -1,0 +1,41 @@
+{
+  "topic": "Daily tech update: Security firm Mooth reports ChatGPT Mac app sent local Git code to OpenAI with training/analytics off; OpenAI says a June bug, feature disabled (reported Dec 31, 2026-Jan 1, 2027)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "ChatGPT Mac app",
+      "laptop code editor",
+      "MacBook laptop"
+    ],
+    "lines": [
+      [
+        [
+          "CHATGPT MAC APP SENT",
+          "w"
+        ]
+      ],
+      [
+        [
+          "DEV CODE TO OPENAI",
+          "y"
+        ]
+      ],
+      [
+        [
+          "WITH PRIVACY OFF",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Privacy surprise in a tool developers use daily; invites strong opinions in comments.",
+  "hook": "ChatGPT's Mac app reportedly sent developers' local code to OpenAI with privacy settings off",
+  "alt_hook": "Typing 'hi' in the ChatGPT Mac app reportedly uploaded local code",
+  "first_comment": "Sources: iPhone in Canada (Jan 1, 2027), MACCUS and iThinkDiff reports citing Mooth. OpenAI's response as reported: June bug, feature disabled, servers discard events. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a laptop with code on screen and a black headline band: ChatGPT Mac app sent dev code to OpenAI with privacy off.",
+  "sources": [
+    "https://www.iphoneincanada.ca/2027/01/01/chatgpts-mac-app-sent-users-code-to-openai-with-privacy-settings-off/",
+    "https://maccus.fr/en/chatgpt-desktop-local-code/",
+    "https://www.ithinkdiff.com/chatgpt-desktop-app-uploads-private-code/"
+  ]
+}

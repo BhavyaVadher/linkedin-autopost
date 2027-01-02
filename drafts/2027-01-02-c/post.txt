@@ -1,0 +1,11 @@
+OpenAI switches off GPT-4o and GPT-4.1 in its API on January 14
+
+That's twelve days away. OpenAI announced it on October 14: GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini stop being served, and fine-tuned versions go with them. The recommended replacement is gpt-6-luna, which reportedly can't be fine-tuned.
+
+Azure dates may differ, so check Microsoft's schedule.
+
+My take from migrating old scripts for a living: the model isn't the hard part, the tests are. Keep a fixed set of inputs and expected outputs, run them on the new model, and diff the results before the deadline, not after.
+
+Is anything you run still pinned to GPT-4o?
+
+#AI #OpenAI #Automation #Python #DeveloperTools

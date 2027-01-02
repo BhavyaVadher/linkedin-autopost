@@ -1,0 +1,11 @@
+ChatGPT's Mac app reportedly sent developers' local code to OpenAI with privacy settings off
+
+Security firm Mooth says typing just "hi" inside a Git repo was enough to trigger an upload of changed and untracked files, even with training and analytics switched off.
+
+OpenAI says a bug from June caused it, that it has disabled the feature and changed its servers to discard these events, and that training opt-outs were respected. Mooth couldn't say how long the data was kept.
+
+My take from banking tech: a privacy toggle is a promise, not a guarantee. When a tool can see a repo, I test what leaves the machine before I trust it. Same habit I use when I prove two scripts give identical output.
+
+Do you check what your dev tools send out, or trust the settings page?
+
+#AI #DeveloperTools #Privacy #Security #ChatGPT

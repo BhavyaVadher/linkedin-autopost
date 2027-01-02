@@ -1,0 +1,11 @@
+Google just doubled the price of Gemini Flash API calls
+
+Since January 1, standard Gemini 3.8 Flash is $1.50 per million input tokens (was $0.75) and $7.50 for output (was $3.75). Cached input, Batch and Flex tiers doubled too. The introductory rates ended Dec 31.
+
+Reports say consumer Gemini plans are unchanged, and that the new price now matches Google's newer model.
+
+My take: "cheap model" pricing is a moving target. If you build automations on an API, keep the model name in config, log token use per job, and test a swap before the bill arrives. Boring, but it saves a surprise.
+
+Did a price change ever break your budget or pipeline?
+
+#AI #Gemini #Automation #DeveloperTools #Google

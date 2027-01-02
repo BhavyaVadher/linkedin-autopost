@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: OpenAI retires GPT-4o and GPT-4.1 from its API on Jan 14, 2027, including fine-tuned versions (announced Oct 14, 2026)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "OpenAI",
+      "laptop code",
+      "computer server"
+    ],
+    "lines": [
+      [
+        [
+          "GPT-4O AND GPT-4.1",
+          "y"
+        ]
+      ],
+      [
+        [
+          "LEAVE OPENAI'S API",
+          "w"
+        ]
+      ],
+      [
+        [
+          "ON JANUARY 14",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "A hard deadline affects many builders and prompts 'are you affected?' replies.",
+  "hook": "OpenAI switches off GPT-4o and GPT-4.1 in its API on January 14",
+  "alt_hook": "12 days left: GPT-4o is leaving OpenAI's API",
+  "first_comment": "Sources: datanorth.ai, ChatFin and DEV Community summaries of OpenAI's deprecations notice. Check OpenAI's deprecations page and Microsoft's schedule for Azure. Photo credit will be added by the Action.",
+  "alt_text": "Photo of a computer with code and a black headline band: GPT-4o and GPT-4.1 leave OpenAI's API on January 14.",
+  "sources": [
+    "https://datanorth.ai/news/gpt-4o-and-gpt-4-1-leave-openais-api-on-14-january-2027-fine-tuned-versions-included",
+    "https://chatfin.ai/blog/openai-retires-gpt-4o-gpt-4-1-api-14-january-2027/",
+    "https://tray.ai/blog/ai-model-retirements-2027/"
+  ],
+  "backup": true
+}

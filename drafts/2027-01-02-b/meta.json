@@ -1,0 +1,42 @@
+{
+  "topic": "Daily tech update: Google doubles Gemini 3.8 Flash API prices as introductory rates end (effective Jan 1, 2027)",
+  "image_type": "headline",
+  "headline": {
+    "photo_queries": [
+      "Google data center",
+      "server rack",
+      "data center servers"
+    ],
+    "lines": [
+      [
+        [
+          "GOOGLE JUST DOUBLED",
+          "w"
+        ]
+      ],
+      [
+        [
+          "GEMINI FLASH API",
+          "y"
+        ]
+      ],
+      [
+        [
+          "PRICES ON JAN 1",
+          "w"
+        ]
+      ]
+    ]
+  },
+  "why": "Hits every developer's budget; concrete numbers are easy to discuss.",
+  "hook": "Google just doubled the price of Gemini Flash API calls",
+  "alt_hook": "Gemini Flash's intro price is gone: API costs doubled on Jan 1",
+  "first_comment": "Sources: reports from Jan 1, 2027 (ts2.tech, n8nlab, App Developer Magazine). Check Google's official Gemini API price page for current rates. Photo credit will be added by the Action.",
+  "alt_text": "Photo of server racks in a data center with a black headline band: Google just doubled Gemini Flash API prices on Jan 1.",
+  "sources": [
+    "https://ts2.tech/en/google-doubles-gemini-3-8-flash-api-prices-as-introductory-rates-end/",
+    "https://appdevelopermagazine.com/gemini-api-pricing-doubles-for-flash/",
+    "https://n8nlab.io/news/google-doubles-gemini-flash-api-prices"
+  ],
+  "backup": true
+}
